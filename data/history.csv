@@ -11434,7 +11434,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-10-28,15:52,2026-10-28,RCT,Redcloud Holdings Plc,Senn Nikolaus Beat,"Dir, 10%",P - Purchase,0.25,1700000,11986524,+17%,425000,False
 2026-10-28,20:54,2026-10-28,TTMI,Ttm Technologies Inc,Roks Edwin,"Pres, CEO",P - Purchase,88.07,5000,64483,+8%,440350,True
 2026-10-28,20:52,2026-10-28,TTMI,Ttm Technologies Inc,Ali Wajid,Dir,P - Purchase,90.25,10000,35835,+39%,902461,True
-2026-10-29,09:51,2026-10-28,BFC,Bank First Corp,Sprang Todd A.,Dir,P - Purchase,148.37,400,2431,+20%,59348,False
+2026-10-29,09:51,2026-10-28,BFC,Bank First Corp,Sprang Todd A.,Dir,P - Purchase,148.37,400,2431,+20%,59348,True
 2026-10-29,09:40,2026-10-28,TFC,Truist Financial Corp,Lyons Michael P.,"Pres, CEO",P - Purchase,48.36,25000,46000,+119%,1209050,False
 2026-10-29,09:35,2026-10-28,ACTU,"Actuate Therapeutics, Inc.",Schmitt Daniel M,"Pres, CEO, Dir",P - Purchase,0.36,140844,1073300,+15%,50000,False
 2026-10-29,09:08,2026-10-28,BBT,Beacon Financial Corp,Callahan Mary Anne,Dir,P - Purchase,30.21,3200,39083,+9%,96672,True
@@ -12555,7 +12555,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-20,06:19,2026-11-18,ECX,Ecarx Holdings Inc.,Shen Ziyu,CEO,P - Purchase,0.74,216110,3921920,+6%,160894,False
 2026-11-20,06:06,2026-11-20,TSM,Taiwan Semiconductor Manufacturing Co Ltd,Lu Lee-Chung,VP,P - Purchase,60.57,5000,318514,+2%,302850,True
 2026-11-20,06:00,2026-11-18,UAMY,United States Antimony Corp,Bardswich Lloyd,"Dir, EVP, Chief Mining Eng",P - Purchase,2.53,10000,947881,+1%,25300,False
-2026-11-20,06:00,2026-11-18,PDYN,Palladyne Ai Corp.,Wolff Benjamin G,"Pres, CEO",P - Purchase,2.82,15000,7832013,0%,42251,False
+2026-11-20,06:00,2026-11-18,PDYN,Palladyne Ai Corp.,Wolff Benjamin G,"Pres, CEO",P - Purchase,2.82,15000,7832013,0%,42251,True
 2026-11-20,20:59,2026-11-18,BOLD,"Boundless Bio, Inc.",Tang Kevin,10%,P - Purchase,2.36,103612,3152991,+3%,244231,False
 2026-11-20,20:22,2026-11-19,UPST,"Upstart Holdings, Inc.",Gu Paul,CEO,P - Purchase,17.20,50000,1497546,+3%,860065,True
 2026-11-20,20:21,2026-11-20,UPST,"Upstart Holdings, Inc.",Girouard Dave,"Dir, 10%",P - Purchase,15.85,60000,10805746,+1%,950988,True
@@ -12958,3 +12958,14 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-27,16:05,2026-11-25,CCG,Cheche Group Inc.,Zhang Lei,"CEO, 10%",P - Purchase,10.36,120000,120000,New,1243200,False
 2026-11-27,16:04,2026-11-24,SEI,"Solaris Energy Infrastructure, Inc.",Teague Aj,Dir,P - Purchase,55.78,580,134315,0%,32351,True
 2026-11-27,16:01,2026-11-24,SKYD,Skydance Corp,Cardinale Gerald J.,Dir,P - Purchase,6.53,22940,438541544,0%,149883,False
+2026-11-30,12:43,2026-11-25,BBCI,Bradbury Capital Inc.,Loo See Yuen,"CEO, 10%",P - Purchase,2.43,87295,14902295,+1%,212173,False
+2026-11-30,11:26,2026-11-25,SRTS,"Sensus Healthcare, Inc.",Sachetta Eric,Dir,P - Purchase,2.03,44272,422724,+12%,89784,True
+2026-11-30,10:31,2026-11-27,BORR,Borr Drilling Ltd,Troim Tor Olav,Dir,P - Purchase,4.18,500000,50662517,+1%,2087850,False
+2026-11-30,10:13,2026-11-06,BFC,Bank First Corp,Kantamneni Sriraj,Dir,P - Purchase,147.47,1000,1000,New,147474,True
+2026-11-30,08:48,2026-11-25,LUMN,"Lumen Technologies, Inc.",Hinshaw John M,Dir,P - Purchase,3.50,30000,57729,+108%,105000,False
+2026-11-30,07:24,2026-11-25,SHMD,Schmid Group N.V.,Speth Ralf,Dir,P - Purchase,1.81,63689,333000,+24%,115277,False
+2026-11-30,07:00,2026-10-16,GDTC,Cytomed Therapeutics Ltd,Choo Chee Kong,"Dir, 10%",P - Purchase,0.86,120790,1049476,+13%,104176,False
+2026-11-30,07:00,2026-11-25,BMR,Beamr Imaging Ltd.,Barnoach Tal,Dir,P - Purchase,0.90,50000,113121,+79%,45000,False
+2026-11-30,06:15,2026-11-27,GNL,"Global Net Lease, Inc.",Monahan Michael J. U.,Dir,P - Purchase,6.50,10000,74339,+16%,64990,True
+2026-11-30,06:01,2026-11-20,IPWR,Ideal Power Inc.,Somo David M,"Pres, CEO",P - Purchase,1.70,35000,415927,+9%,59500,False
+2026-11-30,06:00,2026-11-25,PDYN,Palladyne Ai Corp.,Young Michael T.,Dir,P - Purchase,2.29,12000,50202,+31%,27433,True
