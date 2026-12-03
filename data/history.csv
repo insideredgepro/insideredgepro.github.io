@@ -12318,7 +12318,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-18,16:02,2026-11-16,OPAL,Opal Fuels Inc.,Comora Adam,Co-CEO,P - Purchase,1.23,50000,559626,+10%,61441,True
 2026-11-18,16:01,2026-11-17,DTI,Drilling Tools International Corp,Rodriguez Aldo,VP of Sales,P - Purchase,1.60,28500,156926,+22%,45640,True
 2026-11-18,16:01,2026-11-18,LWLG,"Lightwave Logic, Inc.",Graffam Fred,CFO,P - Purchase,2.87,10000,406694,+3%,28700,False
-2026-11-18,21:45,2026-11-17,STXS,"Stereotaxis, Inc.",Menawat Arun Swarup,Dir,P - Purchase,0.82,121561,1157121,+12%,99984,False
+2026-11-18,21:45,2026-11-17,STXS,"Stereotaxis, Inc.",Menawat Arun Swarup,Dir,P - Purchase,0.82,121561,1157121,+12%,99984,True
 2026-11-19,14:02,2026-11-17,PRTA,Prothena Corp Public Ltd Co,Scully William P,10%,P - Purchase,8.09,50000,1743000,+3%,404680,False
 2026-11-19,13:44,2026-11-18,HMH,Hmh Holding Inc,Bergsvik Eirik,CEO,P - Purchase,11.01,8000,152234,+6%,88080,True
 2026-11-19,13:04,2026-10-06,ELTK,Eltek Ltd,Nissan Yitzhak,Dir,P - Purchase,6.74,20163,4240252,0%,135834,False
@@ -12969,14 +12969,14 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-30,06:15,2026-11-27,GNL,"Global Net Lease, Inc.",Monahan Michael J. U.,Dir,P - Purchase,6.50,10000,74339,+16%,64990,True
 2026-11-30,06:01,2026-11-20,IPWR,Ideal Power Inc.,Somo David M,"Pres, CEO",P - Purchase,1.70,35000,415927,+9%,59500,False
 2026-11-30,06:00,2026-11-25,PDYN,Palladyne Ai Corp.,Young Michael T.,Dir,P - Purchase,2.29,12000,50202,+31%,27433,True
-2026-11-30,21:55,2026-11-25,LOOP,"Loop Industries, Inc.",Geygan Jeffrey Richart,Dir,P - Purchase,0.20,15893835,19213729,+479%,3226449,False
-2026-11-30,20:56,2026-11-25,WKHS,Workhorse Group Inc.,Magness Gary D,10%,P - Purchase,1.99,75120,8192150,+1%,149779,False
+2026-11-30,21:55,2026-11-25,LOOP,"Loop Industries, Inc.",Geygan Jeffrey Richart,Dir,P - Purchase,0.20,15893835,19213729,+479%,3226449,True
+2026-11-30,20:56,2026-11-25,WKHS,Workhorse Group Inc.,Magness Gary D,10%,P - Purchase,1.99,75120,8192150,+1%,149779,True
 2026-11-30,19:16,2026-11-25,BH,Biglari Holdings Inc.,"Biglari, Sardar","COB, CEO, 10%",P - Purchase,370.72,11570,1679789,+1%,4289274,False
 2026-11-30,19:07,2026-11-27,API,"Agora, Inc.",Zhao Bin,CEO,P - Purchase,3.42,75873,85951904,0%,259516,False
 2026-11-30,19:04,2026-11-25,MOBI,"Mobia Medical, Inc.",Ellison Douglas T,Chief Commercial Officer,P - Purchase,13.94,10000,11310,+763%,139440,True
 2026-11-30,19:04,2026-11-19,AUNA,Auna S.A.,Zamora Leon Jesus,Pres,P - Purchase,3.92,6400,130664,+5%,25090,False
 2026-11-30,18:09,2026-11-25,FEMY,Femasys Inc,Moorhead John Hunnewell Jr,Dir,P - Purchase,1.16,25152,25152,New,29288,False
-2026-11-30,18:00,2026-11-25,LOOP,"Loop Industries, Inc.",Geygan Jeffrey Richart,Dir,P - Purchase,0.01,16490000,20013857,+468%,121224,False
+2026-11-30,18:00,2026-11-25,LOOP,"Loop Industries, Inc.",Geygan Jeffrey Richart,Dir,P - Purchase,0.01,16490000,20013857,+468%,121224,True
 2026-11-30,17:54,2026-11-25,CLW,Clearwater Paper Corp,Passarello Mathew D,SVP CFO,P - Purchase,16.81,1785,27999,+7%,30000,True
 2026-11-30,17:35,2026-11-25,DOCN,"Digitalocean Holdings, Inc.",Jenson Warren,Dir,P - Purchase,70.54,1410,35398,+4%,99461,False
 2026-11-30,17:30,2026-11-25,LEE,"Lee Enterprises, Inc",Hoffmann David Henry,"Dir, 10%",P - Purchase,6.85,27511,12252921,0%,188433,False
@@ -13025,7 +13025,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-01,16:33,2026-11-30,JUSH,Jushi Holdings Inc.,Arsenault Denis J.,10%,P - Purchase,0.43,70000,8346633,+1%,30100,False
 2026-12-01,16:31,2026-11-30,BHR,Braemar Hotels & Resorts Inc.,Haiman Robert G.,GC,P - Purchase,3.24,30510,78375,+64%,98989,True
 2026-12-01,16:30,2026-11-27,BHR,Braemar Hotels & Resorts Inc.,Stockton Richard J,"Pres, CEO",P - Purchase,3.81,60000,1248235,+5%,228800,True
-2026-12-01,16:15,2026-11-27,UVV,Universal Corp /Va/,Wigner Preston Douglas,"COB, Pres, CEO",P - Purchase,32.85,6114,129204,+5%,200861,False
+2026-12-01,16:15,2026-11-27,UVV,Universal Corp /Va/,Wigner Preston Douglas,"COB, Pres, CEO",P - Purchase,32.85,6114,129204,+5%,200861,True
 2026-12-01,16:10,2026-11-30,UMAC,"Unusual Machines, Inc.",Evans Allan Thomas,CEO,P - Purchase,9.92,100000,1689141,+6%,991590,False
 2026-12-01,16:04,2026-11-30,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,145.74,13400,450140,+3%,1952926,False
 2026-12-01,16:02,2026-11-27,AMCI,Amc Robotics Corp,Da Shengwei (Sean),"CEO, 10%",P - Purchase,1.01,152223,17592238,+1%,153082,False
@@ -13037,7 +13037,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-01,08:36,2026-11-30,PLUG,Plug Power Inc,Crespo Jose Luis,"CEO, Pres",P - Purchase,1.09,100000,476990,+27%,108500,False
 2026-12-01,08:25,2026-11-27,SRTA,"Strata Critical Medical, Inc.",Heyburn William A.,"Co-CEO, CFO",P - Purchase,4.79,20879,1778729,+1%,99996,False
 2026-12-01,06:09,2026-11-27,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.10,834000,83512620,+1%,86230,False
-2026-12-01,06:08,2026-11-27,BZUN,Baozun Inc.,Wu Junhua,Chief Strategy Officer,P - Purchase,2.76,28000,309170,+10%,77280,False
+2026-12-01,06:08,2026-11-27,BZUN,Baozun Inc.,Wu Junhua,Chief Strategy Officer,P - Purchase,2.76,28000,309170,+10%,77280,True
 2026-12-01,06:03,2026-11-27,YUMC,"Yum China Holdings, Inc.",Dimitrief Alexander,Dir,P - Purchase,52.93,3809,12500,+44%,201621,False
 2026-12-02,20:47,2026-11-30,LAB,Standard Biotools Inc.,"Casdin Partners Master Fund, L.P.","Dir, 10%",P - Purchase,22.13,60000,0,-100%,1327903,False
 2026-12-02,19:30,2026-12-02,FCPT,"Four Corners Property Trust, Inc.",Lenehan William H,"Pres, CEO",P - Purchase,22.89,6554,803646,+1%,150001,False
@@ -13054,14 +13054,14 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-02,16:15,2026-11-30,UVV,Universal Corp /Va/,Diel Steven S.,See Remarks,P - Purchase,33.06,10000,46240,+28%,330622,True
 2026-12-02,16:13,2026-12-01,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,144.27,13400,463540,+3%,1933167,False
 2026-12-02,16:10,2026-12-02,ORBS,Eightco Holdings Inc.,O'Donnell Kevin J,CEO,P - Purchase,0.58,50000,1446485,+4%,28990,True
-2026-12-02,16:06,2026-11-30,FLNA,"Filana Therapeutics, Inc.",Barry Richard,"Pres, CEO",P - Purchase,0.83,90083,2178670,+4%,74769,False
+2026-12-02,16:06,2026-11-30,FLNA,"Filana Therapeutics, Inc.",Barry Richard,"Pres, CEO",P - Purchase,0.83,90083,2178670,+4%,74769,True
 2026-12-02,16:01,2026-11-30,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.22,19882,11940105,0%,64046,False
 2026-12-02,16:01,2026-12-02,UCB,United Community Banks Inc,Davis Sally Pope,Dir,P - Purchase,35.52,1500,9620,+18%,53273,False
 2026-12-02,16:01,2026-12-01,ORBS,Eightco Holdings Inc.,Lee Thomas Jong,Dir,P - Purchase,0.57,178571,178571,New,101357,True
 2026-12-02,15:23,2026-12-01,RAKR,Rainmaker Worldwide Inc.,Viva Industries Inc.,10%,P - Purchase,0.01,24000000,31815979,+307%,120000,False
 2026-12-02,15:21,2026-11-30,MLP,Maui Land & Pineapple Co Inc,Case Stephen M,"Dir, 10%",P - Purchase,14.00,4000,12068821,0%,56000,False
 2026-12-02,14:17,2023-07-13,GWRS,"Global Water Resources, Inc.",Cohn Andrew M.,Dir,P - Purchase,13.11,5600,2775628,0%,73416,False
-2026-12-02,13:43,2026-11-30,STXS,"Stereotaxis, Inc.",Shamir Nachum,Dir,P - Purchase,0.96,47750,227077,+27%,45792,False
+2026-12-02,13:43,2026-11-30,STXS,"Stereotaxis, Inc.",Shamir Nachum,Dir,P - Purchase,0.96,47750,227077,+27%,45792,True
 2026-12-02,13:37,2026-12-02,CWBC,Community West Bancshares,Gill Jagroop,Dir,P - Purchase,23.95,6500,606567,+1%,155675,True
 2026-12-02,13:10,2026-12-02,GPRE,Green Plains Inc.,Sweeney Patrick Francis,Dir,P - Purchase,11.76,9000,60738,+17%,105840,False
 2026-12-02,12:28,2026-11-30,BBCI,Bradbury Capital Inc.,Loo See Yuen,"CEO, 10%",P - Purchase,3.41,85000,14987295,+1%,289550,False
