@@ -63,6 +63,27 @@
     "scraped_at": "2026-12-02T04:55:02.260261+00:00"
   },
   {
+    "id": "20003804528",
+    "politician_name": "Deborah Dingell",
+    "party": "Democrat",
+    "chamber": "House",
+    "state": "MI",
+    "company": "The Coca-Cola Co",
+    "ticker": "KO:US",
+    "sector": "consumer-staples",
+    "transaction_type": "SELL",
+    "tx_type_extended": "",
+    "traded_on": "2026-11-23",
+    "trade_published": "2026-12-03",
+    "filed_after_days": "9",
+    "price": "$95.88",
+    "value": 32500,
+    "amount": "$15K\u2013$50K",
+    "owner": "Not Disclosed",
+    "comment": "Subholding Of: Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust",
+    "scraped_at": "2026-12-03T17:10:02.644795+00:00"
+  },
+  {
     "id": "20003804262",
     "politician_name": "Jennifer McClellan",
     "party": "Democrat",
@@ -249,7 +270,7 @@
     "amount": "$15K\u2013$50K",
     "owner": "Not Disclosed",
     "comment": "Abbvie Inc Note MAT 3/15/34 Subholding Of: Focus Partners IRA Description: Fixed Coupon",
-    "scraped_at": "2026-12-03T04:55:01.811016+00:00"
+    "scraped_at": "2026-12-03T17:10:02.644880+00:00"
   },
   {
     "id": "20003804462",
@@ -270,7 +291,7 @@
     "amount": "$1K\u2013$15K",
     "owner": "Not Disclosed",
     "comment": "Subholding Of: Focus Partners IRA",
-    "scraped_at": "2026-12-03T04:55:01.811047+00:00"
+    "scraped_at": "2026-12-03T17:10:02.644886+00:00"
   },
   {
     "id": "20003804463",

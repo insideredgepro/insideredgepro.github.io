@@ -63,6 +63,27 @@
     "scraped_at": "2026-12-02T04:55:02.260261+00:00"
   },
   {
+    "id": "20003804528",
+    "politician_name": "Deborah Dingell",
+    "party": "Democrat",
+    "chamber": "House",
+    "state": "MI",
+    "company": "The Coca-Cola Co",
+    "ticker": "KO:US",
+    "sector": "consumer-staples",
+    "transaction_type": "SELL",
+    "tx_type_extended": "",
+    "traded_on": "2026-11-23",
+    "trade_published": "2026-12-03",
+    "filed_after_days": "9",
+    "price": "$95.88",
+    "value": 32500,
+    "amount": "$15K\u2013$50K",
+    "owner": "Not Disclosed",
+    "comment": "Subholding Of: Morgan Stanley Smith Barney LLC Brokerage Account - Spouse Irrevocable Trust",
+    "scraped_at": "2026-12-03T17:10:02.644795+00:00"
+  },
+  {
     "id": "20003804262",
     "politician_name": "Jennifer McClellan",
     "party": "Democrat",
@@ -249,7 +270,7 @@
     "amount": "$15K\u2013$50K",
     "owner": "Not Disclosed",
     "comment": "Abbvie Inc Note MAT 3/15/34 Subholding Of: Focus Partners IRA Description: Fixed Coupon",
-    "scraped_at": "2026-12-03T04:55:01.811016+00:00"
+    "scraped_at": "2026-12-03T17:10:02.644880+00:00"
   },
   {
     "id": "20003804462",
@@ -270,7 +291,7 @@
     "amount": "$1K\u2013$15K",
     "owner": "Not Disclosed",
     "comment": "Subholding Of: Focus Partners IRA",
-    "scraped_at": "2026-12-03T04:55:01.811047+00:00"
+    "scraped_at": "2026-12-03T17:10:02.644886+00:00"
   },
   {
     "id": "20003804463",
@@ -30240,48 +30261,6 @@
     "scraped_at": "2026-11-19T03:31:58.043498+00:00"
   },
   {
-    "id": "20003802274",
-    "politician_name": "John McGuire",
-    "party": "Republican",
-    "chamber": "House",
-    "state": "VA",
-    "company": "Apple Inc",
-    "ticker": "AAPL:US",
-    "sector": "information-technology",
-    "transaction_type": "SELL",
-    "tx_type_extended": "",
-    "traded_on": "2026-08-18",
-    "trade_published": "2026-09-03",
-    "filed_after_days": "15",
-    "price": "$310.03",
-    "value": 8000,
-    "amount": "$1K\u2013$15K",
-    "owner": "Spouse",
-    "comment": "Subholding Of: Merrill Lynch SEP IRA",
-    "scraped_at": "2026-11-19T03:32:01.999925+00:00"
-  },
-  {
-    "id": "20003802275",
-    "politician_name": "John McGuire",
-    "party": "Republican",
-    "chamber": "House",
-    "state": "VA",
-    "company": "NVIDIA Corporation",
-    "ticker": "NVDA:US",
-    "sector": "information-technology",
-    "transaction_type": "BUY",
-    "tx_type_extended": "",
-    "traded_on": "2026-08-18",
-    "trade_published": "2026-09-03",
-    "filed_after_days": "15",
-    "price": "$219.74",
-    "value": 8000,
-    "amount": "$1K\u2013$15K",
-    "owner": "Spouse",
-    "comment": "Subholding Of: Merrill Lynch SEP IRA",
-    "scraped_at": "2026-11-19T03:32:01.999931+00:00"
-  },
-  {
     "id": "20003803663",
     "politician_name": "Michael McCaul",
     "party": "Republican",
@@ -30954,27 +30933,6 @@
     "scraped_at": "2026-11-19T03:31:54.932847+00:00"
   },
   {
-    "id": "20003802273",
-    "politician_name": "Cleo Fields",
-    "party": "Democrat",
-    "chamber": "House",
-    "state": "LA",
-    "company": "Apple Inc",
-    "ticker": "AAPL:US",
-    "sector": "information-technology",
-    "transaction_type": "BUY",
-    "tx_type_extended": "",
-    "traded_on": "2026-08-13",
-    "trade_published": "2026-09-03",
-    "filed_after_days": "20",
-    "price": "$305.26",
-    "value": 8000,
-    "amount": "$1K\u2013$15K",
-    "owner": "Not Disclosed",
-    "comment": "Subholding Of: Morgan Stanley - E*TRADE #2",
-    "scraped_at": "2026-11-19T03:32:01.999935+00:00"
-  },
-  {
     "id": "20003803624",
     "politician_name": "Michael McCaul",
     "party": "Republican",
@@ -31267,27 +31225,6 @@
     "owner": "Spouse",
     "comment": "Ritu Ahuja 1994 Trust",
     "scraped_at": "2026-11-19T03:31:58.043248+00:00"
-  },
-  {
-    "id": "20003802276",
-    "politician_name": "Michael Rulli",
-    "party": "Republican",
-    "chamber": "House",
-    "state": "OH",
-    "company": "The Allstate Corporation",
-    "ticker": "ALL:US",
-    "sector": "financials",
-    "transaction_type": "SELL",
-    "tx_type_extended": "",
-    "traded_on": "2026-08-12",
-    "trade_published": "2026-09-03",
-    "filed_after_days": "21",
-    "price": "$255.84",
-    "value": 8000,
-    "amount": "$1K\u2013$15K",
-    "owner": "Not Disclosed",
-    "comment": "Subholding Of: Merrill Lynch SIMPLE Managed Account",
-    "scraped_at": "2026-11-19T03:32:01.999914+00:00"
   },
   {
     "id": "20003802778",
@@ -33451,27 +33388,6 @@
     "owner": "Spouse",
     "comment": "Ritu Ahuja Declaration of Trust",
     "scraped_at": "2026-11-19T03:31:54.932819+00:00"
-  },
-  {
-    "id": "20003802277",
-    "politician_name": "Michael Rulli",
-    "party": "Republican",
-    "chamber": "House",
-    "state": "OH",
-    "company": "Equinix Inc",
-    "ticker": "EQIX:US",
-    "sector": "real-estate",
-    "transaction_type": "BUY",
-    "tx_type_extended": "",
-    "traded_on": "2026-08-07",
-    "trade_published": "2026-09-03",
-    "filed_after_days": "26",
-    "price": "$1,042.62",
-    "value": 8000,
-    "amount": "$1K\u2013$15K",
-    "owner": "Not Disclosed",
-    "comment": "Subholding Of: Merrill Lynch SIMPLE Managed Account",
-    "scraped_at": "2026-11-19T03:32:01.999919+00:00"
   },
   {
     "id": "20003802767",
