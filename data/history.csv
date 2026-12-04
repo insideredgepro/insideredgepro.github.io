@@ -12465,7 +12465,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-19,16:28,2026-11-17,PPALI,,Baltera Robert Jr.,Director,P - Purchase,1.01,50000,511904,+11%,50285,False
 2026-11-19,16:27,2026-11-13,SSKYH,,Gessow Andrew J,Director,P - Purchase,11.28,5000,27910,+22%,56400,False
 2026-11-19,16:23,2026-11-18,DDTI,,Domino Michael Wayne Jr.,"President, DTR Division",P - Purchase,1.62,35000,1465006,+2%,56595,True
-2026-11-19,16:21,2026-11-19,BBCML,,Perdue Michael J,Director,P - Purchase,30.20,5000,13000,+62%,151000,False
+2026-11-19,16:21,2026-11-19,BBCML,,Perdue Michael J,Director,P - Purchase,30.20,5000,13000,+62%,151000,True
 2026-11-19,16:21,2026-10-30,SSMTK,,Zaino Fredric Gordon,10% Owner,P - Purchase,0.38,213334,266769,+399%,80000,False
 2026-11-19,16:21,2026-11-02,SSMTK,,Zaino Fredric Gordon,10% Owner,P - Purchase,0.29,294428,243600,New,83956,False
 2026-11-19,16:20,2026-11-18,DDTI,,Rodriguez Aldo,Vice President of Sales,P - Purchase,1.59,31500,188426,+20%,49965,True
@@ -13106,3 +13106,111 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-03,06:30,2026-12-02,ABTC,American Bitcoin Corp.,Mateen Justin,Dir,P - Purchase,5.98,675000,1167297,+137%,4038593,True
 2026-12-03,06:26,2026-12-01,BZUN,Baozun Inc.,Wu Junhua,Chief Strategy Officer,P - Purchase,2.94,10000,319170,+3%,29400,True
 2026-12-03,06:10,2026-12-01,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.13,1148000,84660620,+1%,149986,False
+2026-12-04,06:00,2026-12-03,NNTHI,,Heshmatpour Amir F,"CEO, President",P - Purchase,3.37,24000,3377000,+1%,80921,False
+2026-12-03,21:20,2026-12-01,JJBS,,Batista Wesley Mendonca,Director,P - Purchase,12.35,384300,4894522,+9%,4746105,True
+2026-12-03,21:19,2026-12-01,JJBS,,Batista Joesley Mendonca,Director,P - Purchase,12.35,384300,4894522,+9%,4746105,True
+2026-12-03,20:04,2026-11-30,FFBDT,,Basolis Elbert G Jr,Director,P - Purchase,1.00,2000000,6630189,+43%,2000000,False
+2026-12-03,19:11,2026-12-03,BBHR,,Hirsch Daniel J.,Director,P - Purchase,1.87,35000,50000,+233%,65450,True
+2026-12-03,19:11,2026-12-02,BBHR,,Hirsch Daniel J.,Director,P - Purchase,1.80,15000,15000,New,27000,True
+2026-12-03,19:00,2026-12-03,AAPI,"Apple iSports Group, Inc.",Zhao Bin,Chief Executive Officer,P - Purchase,3.37,39700,2623498,+2%,133789,False
+2026-12-03,19:00,2026-12-02,AAPI,"Apple iSports Group, Inc.",Zhao Bin,Chief Executive Officer,P - Purchase,3.35,39249,2583798,+2%,131567,False
+2026-12-03,19:00,2026-12-01,AAPI,"Apple iSports Group, Inc.",Zhao Bin,Chief Executive Officer,P - Purchase,3.40,39612,2544549,+2%,134669,False
+2026-12-03,18:27,2026-12-02,AABTC,,Busch Richard,Director,P - Purchase,5.98,45000,168264,+37%,269082,True
+2026-12-03,18:26,2026-12-02,TTEAM,,Cannon-Brookes Michael,"CEO, Co-Founder",P - Purchase,149.11,13400,476940,+3%,1998034,False
+2026-12-03,18:18,2026-12-02,DDXYZ,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,25.91,112286,5476763,+2%,2909330,False
+2026-12-03,18:12,2026-12-02,GGF,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,9.85,5532,3957008,+0%,54490,False
+2026-12-03,18:06,2026-12-02,MMXF,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,20.58,3768,2890360,+0%,77545,False
+2026-12-03,17:29,2026-12-03,LLEE,,Hoffmann David Henry,Director,P - Purchase,6.99,10029,11673219,+0%,70103,False
+2026-12-03,17:29,2026-12-02,LLEE,,Hoffmann David Henry,Director,P - Purchase,7.13,10029,11663190,+0%,71507,False
+2026-12-03,17:29,2026-12-01,LLEE,,Hoffmann David Henry,Director,P - Purchase,7.14,10029,11653161,+0%,71607,False
+2026-12-03,17:19,2026-12-01,RRMIX,,Fleming Ned N Iii,Director,P - Purchase,6.19,5000,50000,+11%,30950,True
+2026-12-03,17:15,2026-12-03,FFUN,,Jaffer Rehan,Director,P - Purchase,11.79,145000,8445000,+2%,1709550,False
+2026-12-03,17:15,2026-12-02,FFUN,,Jaffer Rehan,Director,P - Purchase,11.78,150000,8300000,+2%,1767000,False
+2026-12-03,17:15,2026-12-01,FFUN,,Jaffer Rehan,Director,P - Purchase,12.05,50000,8150000,+1%,602500,False
+2026-12-03,17:03,2026-12-02,FFIVN,,Ramakrishna Sudhakar,Director,P - Purchase,26.25,11000,32336,+52%,288750,False
+2026-12-03,16:49,2026-12-03,IIBCP,,Mohr Gavin A.,Executive Vice President,P - Purchase,33.93,1000,28396,+4%,33928,False
+2026-12-03,16:18,2026-12-01,PPETS,,Nina Capital Holdings Inc.,10% Owner,P - Purchase,0.82,50000,2650000,+2%,41165,False
+2026-12-03,16:15,2026-12-02,JJMSB,,Kinney Jonathan Craig,Director,P - Purchase,22.54,1264,281190,+0%,28491,False
+2026-12-03,16:15,2026-12-02,JJMSB,,Kinney Jonathan Craig,Director,P - Purchase,22.54,1143,331144,+0%,25763,False
+2026-12-03,16:15,2026-12-03,CCGON,,Kuan Arthur,Chief Executive Officer,P - Purchase,85.32,20000,248916,+9%,1706400,False
+2026-12-03,16:10,2026-12-03,KKRT,KKR & Co. Inc. 6.875% Subordina,Yu Alan,Chief Executive Officer,P - Purchase,35.09,20575,6129919,+0%,721890,False
+2026-12-03,16:10,2026-12-02,KKRT,KKR & Co. Inc. 6.875% Subordina,Yu Alan,Chief Executive Officer,P - Purchase,34.13,12163,6109344,+0%,415084,False
+2026-12-03,16:05,2026-12-01,BBNGO,,Luderer Albert,Interim Chief Executive,P - Purchase,0.87,127439,127439,New,110999,False
+2026-12-03,16:05,2026-12-03,BBCML,,Laverne Robert G.,Director,P - Purchase,29.68,2000,96928,+2%,59360,True
+2026-12-03,16:05,2026-12-01,AADEA,,Moloney Daniel M,Director,P - Purchase,16.27,10000,127190,+9%,162700,True
+2026-12-03,16:05,2026-12-02,AADEA,,Vij Sandeep,Director,P - Purchase,16.11,6100,27090,+29%,98271,True
+2026-12-03,15:31,2026-12-02,CCOSM,,Siokas Grigorios,Chief Executive Officer,P - Purchase,2.74,60219,790115,+8%,165000,False
+2026-12-03,14:00,2026-12-02,NNTB,,Lynch Mark T,Director,P - Purchase,53.70,5000,250972,+2%,268500,False
+2026-12-03,13:41,2026-12-01,NNMCO,,Bank Of America Corp /De/,10% Owner,P - Purchase,8.65,4591,4591,New,39712,False
+2026-12-03,08:45,2026-12-02,BBMNR,,Sechan Ii Robert J,Director,P - Purchase,14.23,7017,7017,New,99887,False
+2026-12-03,08:36,2026-12-02,GGPRE,,Grassi Carl J.,Director,P - Purchase,11.69,10000,10000,New,116900,True
+2026-12-03,08:35,2026-12-02,GGPRE,,Havasi Imre,SVP Trading and Commercial Ops,P - Purchase,11.74,8983,79983,+13%,105460,True
+2026-12-03,08:32,2026-12-02,GGPRE,,Osowski Chris,President and CEO,P - Purchase,11.66,4287,230688,+2%,49986,True
+2026-12-03,08:31,2026-12-02,GGPRE,,Anderson James D,Director,P - Purchase,11.87,5000,137150,+4%,59350,True
+2026-12-03,07:52,2026-12-02,OOXBR,,Timothy Wrendon,CFO & Secretary,P - Purchase,0.53,79250,259280,+44%,42375,True
+2026-12-03,07:48,2026-12-02,OOXBR,,Madhu Sanjay,"CEO, President",P - Purchase,0.49,100000,479679,+26%,49220,True
+2026-12-03,06:30,2026-12-02,AABTC,,Mateen Justin,Director,P - Purchase,5.98,675000,1167297,+137%,4038592,True
+2026-12-03,06:26,2026-12-01,BBZUN,,Wu Junhua,Chief Strategy Officer,P - Purchase,2.94,10000,319170,+3%,29400,False
+2026-12-03,06:10,2026-12-02,YYSG,,Yang Donghao,Chief Financial Officer,P - Purchase,0.14,574000,84660620,+1%,78351,False
+2026-12-03,06:10,2026-12-01,YYSG,,Yang Donghao,Chief Financial Officer,P - Purchase,0.12,574000,84086620,+1%,71635,False
+2026-12-02,20:47,2026-11-30,LLAB,,"Casdin Partners Master Fund, L",Director,P - Purchase,23.37,10000,2225284,+0%,233721,False
+2026-12-02,19:30,2026-12-02,FFCPT,,Lenehan William H,President and CEO,P - Purchase,22.89,6554,803646,+1%,150001,False
+2026-12-02,18:58,2026-12-01,GGF,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,9.74,6472,3951476,+0%,63037,False
+2026-12-02,18:43,2026-12-01,MMXF,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,20.53,30624,2886592,+1%,628711,False
+2026-12-02,18:41,2026-12-01,LLRN,,Haggart Dylan G.,Director,P - Purchase,77.42,59911,2360944,+3%,4638310,False
+2026-12-02,18:41,2026-11-30,LLRN,,Haggart Dylan G.,Director,P - Purchase,77.99,65000,2301033,+3%,5069350,False
+2026-12-02,18:31,2026-12-01,DDXYZ,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,25.90,169460,5364477,+3%,4388876,False
+2026-12-02,18:12,2026-12-01,WWKHS,,Magness Gary D,10% Owner,P - Purchase,3.57,10000,30000,+50%,35700,True
+2026-12-02,18:12,2026-12-01,WWKHS,,Magness Gary D,10% Owner,P - Purchase,3.68,21000,140200,+18%,77314,True
+2026-12-02,18:12,2026-11-30,WWKHS,,Magness Gary D,10% Owner,P - Purchase,2.45,32170,25000,New,78708,True
+2026-12-02,18:12,2026-11-30,WWKHS,,Magness Gary D,10% Owner,P - Purchase,2.59,66910,119200,+128%,172989,True
+2026-12-02,18:10,2026-11-30,WWKHS,,Savoie Paul Timothy,Director,P - Purchase,2.51,12000,17000,+240%,30100,True
+2026-12-02,17:55,2026-11-30,LLOOP,,Sellyn Laurence G.,Director,P - Purchase,0.12,350000,937711,+60%,41720,False
+2026-12-02,17:26,2026-12-02,VVTVT,,Baker Bros. Advisors Lp,Director,P - Purchase,22.77,3281,149764,+2%,74703,False
+2026-12-02,17:26,2026-12-01,VVTVT,,Baker Bros. Advisors Lp,Director,P - Purchase,19.75,6938,146671,+5%,137018,False
+2026-12-02,17:26,2026-11-30,VVTVT,,Baker Bros. Advisors Lp,Director,P - Purchase,18.41,4438,140130,+3%,81719,False
+2026-12-02,17:24,2026-11-30,IIESC,,Fouts John Louis,Director,P - Purchase,194.19,2500,2500,New,485475,False
+2026-12-02,17:06,2026-12-02,GGLP,,Global Gp Llc,General Partner,P - Purchase,41.20,2980,211480,+1%,122776,False
+2026-12-02,17:06,2026-12-01,GGLP,,Global Gp Llc,General Partner,P - Purchase,41.03,5000,208500,+2%,205150,False
+2026-12-02,17:06,2026-11-30,GGLP,,Global Gp Llc,General Partner,P - Purchase,40.48,2406,203500,+1%,97395,False
+2026-12-02,16:32,2026-12-01,MMTDR,,Foran Joseph Wm,Chairman and CEO,P - Purchase,50.69,2270,24542,+10%,115066,False
+2026-12-02,16:15,2026-11-30,VVANI,,Williams Gregg,Director,P - Purchase,1.36,148805,42615065,+0%,202375,False
+2026-12-02,16:15,2026-11-27,VVANI,,Williams Gregg,Director,P - Purchase,1.32,63675,42678740,+0%,84051,False
+2026-12-02,16:15,2026-11-30,UUVV,,Diel Steven S.,See Remarks,P - Purchase,33.06,10000,46240,+28%,330622,False
+2026-12-02,16:13,2026-12-01,TTEAM,,Cannon-Brookes Michael,"CEO, Co-Founder",P - Purchase,144.27,13400,463540,+3%,1933167,False
+2026-12-02,16:10,2026-12-02,OORBS,,O'Donnell Kevin J,CEO,P - Purchase,0.58,50000,1446485,+4%,28990,True
+2026-12-02,16:06,2026-11-30,FFLNA,,Barry Richard,President & CEO,P - Purchase,0.83,90083,222723,+68%,74769,False
+2026-12-02,16:05,2026-12-01,PPFLT,,Penn Arthur H,Chairman and CEO,P - Purchase,6.61,20000,416009,+5%,132144,False
+2026-12-02,16:05,2026-11-30,PPFLT,,Penn Arthur H,Chairman and CEO,P - Purchase,6.57,20000,396009,+5%,131404,False
+2026-12-02,16:05,2026-12-01,PPNNT,,Penn Arthur H,Chairman,P - Purchase,3.10,45000,1318423,+4%,139442,False
+2026-12-02,16:05,2026-11-30,PPNNT,,Penn Arthur H,Chairman,P - Purchase,3.03,90000,1273423,+8%,273105,False
+2026-12-02,16:01,2026-11-30,EEP,,"Energy Evolution Master Fund,",10% Owner,P - Purchase,3.23,18466,11938689,+0%,59597,False
+2026-12-02,16:01,2026-12-02,UUCB,,Davis Sally Pope,Director,P - Purchase,35.52,1500,7290,+26%,53273,False
+2026-12-02,16:01,2026-12-01,OORBS,,Lee Thomas Jong,Director,P - Purchase,0.57,178571,178571,New,101357,True
+2026-12-02,15:21,2026-12-01,MMLP,Martin Midstream Partners L.P.,Case Stephen M,Director,P - Purchase,14.08,2000,11996334,+0%,28160,False
+2026-12-02,15:21,2026-11-30,MMLP,Martin Midstream Partners L.P.,Case Stephen M,Director,P - Purchase,13.92,2000,11994334,+0%,27840,False
+2026-12-02,14:17,2023-07-13,GGWRS,,Cohn Andrew M.,Director,P - Purchase,13.11,5600,2733478,+0%,73416,False
+2026-12-02,13:37,2026-12-02,CCWBC,,Gill Jagroop,Director,P - Purchase,23.95,6500,606567,+1%,155675,True
+2026-12-02,13:10,2026-12-02,GGPRE,,Sweeney Patrick Francis,Director,P - Purchase,11.76,9000,60738,+17%,105840,True
+2026-12-02,12:28,2026-12-01,BBBCI,,Loo See Yuen,Chief Executive Officer,P - Purchase,3.51,45000,887295,+5%,157950,False
+2026-12-02,12:28,2026-11-30,BBBCI,,Loo See Yuen,Chief Executive Officer,P - Purchase,3.29,40000,842295,+5%,131600,False
+2026-12-02,10:18,2026-12-01,XXBIT,,Kuendig Thomas Martin,Director,P - Purchase,2.20,42370,400000,+12%,93201,False
+2026-12-02,10:17,2026-12-02,GGRML,,Leblanc Jeff,Chief Financial Officer,P - Purchase,4.31,8000,118406,+7%,34480,False
+2026-12-02,09:25,2026-12-01,CCADL,,Manning Paul B,Director,P - Purchase,2.40,125000,2888527,+5%,300000,False
+2026-12-02,08:16,2026-11-30,AACCS,,Balbirnie Brian R,"Director, CEO",P - Purchase,3.63,12500,657167,+2%,45375,False
+2026-12-01,21:23,2026-11-30,EEONR,,Salvucci Joseph V Sr,Director,P - Purchase,0.22,186587,2616433,+8%,41628,False
+2026-12-01,21:23,2026-11-27,EEONR,,Salvucci Joseph V Sr,Director,P - Purchase,0.23,178988,2429846,+8%,40541,False
+2026-12-01,19:15,2026-12-01,PPLBY,,Docler Holding S.A R.L.,Director,P - Purchase,1.39,233969,22707875,+1%,325006,False
+2026-12-01,19:15,2026-11-30,PPLBY,,Docler Holding S.A R.L.,Director,P - Purchase,1.31,268386,22473906,+1%,352606,False
+2026-12-01,19:15,2026-11-27,PPLBY,,Docler Holding S.A R.L.,Director,P - Purchase,1.29,150966,22205520,+1%,195290,False
+2026-12-01,19:15,2026-12-01,EEPSN,,Stabell Jason,Chief Executive Officer,P - Purchase,5.47,8133,675636,+1%,44488,False
+2026-12-01,19:15,2026-11-30,EEPSN,,Stabell Jason,Chief Executive Officer,P - Purchase,5.35,12543,667503,+2%,67105,False
+2026-12-01,19:15,2026-11-27,EEPSN,,Stabell Jason,Chief Executive Officer,P - Purchase,5.40,12504,654960,+2%,67522,False
+2026-12-01,19:03,2026-11-27,BBHR,,Coe Justin,CFO and CAO,P - Purchase,2.74,15309,23371,+190%,42011,True
+2026-12-01,18:56,2026-11-30,DDXYZ,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,24.62,7067,5195017,+0%,173990,False
+2026-12-01,18:48,2026-11-30,MMXF,,"Saba Capital Management, L.P.",10% Owner,P - Purchase,20.51,40094,2855968,+1%,822328,False
+2026-12-01,17:58,2026-12-01,GGAM,,Davidson Spencer,Chairman,P - Purchase,22.00,10000,199387,+5%,220000,False
+2026-12-01,17:43,2026-12-01,CCWBC,,Bartlein Robert,Director,P - Purchase,23.90,3000,448696,+1%,71700,True
+2026-12-01,17:40,2026-11-27,BBANC,,Kauder Joseph,CHIEF FINANCIAL OFFICER,P - Purchase,24.76,4040,4040,New,100030,False
+2026-12-01,17:38,2026-11-30,FFLNC,,Bulls Herman E,Director,P - Purchase,5.27,25000,194550,+15%,131750,False
+2026-12-01,17:36,2026-11-30,TTRMD,,Smith Simon Mackenzie,Director,P - Purchase,34.76,2891,2891,New,100491,False
