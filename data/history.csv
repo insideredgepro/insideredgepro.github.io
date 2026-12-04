@@ -12992,7 +12992,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-30,16:30,2026-11-25,DCM,"Defi Capital Markets, Inc.",Ault Milton C III,"Dir, 10%",P - Purchase,3.51,12579,1253133,+1%,44129,False
 2026-11-30,16:28,2026-11-25,INR,"Infinity Natural Resources, Inc.",Gray Steven D,Dir,P - Purchase,11.15,21091,128502,+20%,235199,True
 2026-11-30,16:19,2026-11-30,SHBI,Shore Bancshares Inc,Wayson Konrad,Dir,P - Purchase,21.76,1500,88661,+2%,32640,False
-2026-11-30,16:17,2026-11-30,RELY,"Remitly Global, Inc.",Gunningham Sebastian J,CEO,P - Purchase,21.78,50000,768786,+7%,1089000,False
+2026-11-30,16:17,2026-11-30,RELY,"Remitly Global, Inc.",Gunningham Sebastian J,CEO,P - Purchase,21.78,50000,768786,+7%,1089000,True
 2026-11-30,16:15,2026-11-25,ETN,Eaton Corp Plc,Trabacchin Andrea,See Remarks below.,P - Purchase,305.61,1650,1650,New,504257,True
 2026-11-30,16:15,2026-11-25,LFT,"Lument Finance Trust, Inc.",Hunt James Christopher,Dir,P - Purchase,3.44,9498,93853,+11%,32639,False
 2026-11-30,16:11,2026-11-25,JCTC,Jewett Cameron Trading Co Ltd,"Ajb Investment Fund Ii, LP",10%,P - Purchase,2.81,21120,603948,+4%,59345,False
@@ -13214,3 +13214,26 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-01,17:40,2026-11-27,BBANC,,Kauder Joseph,CHIEF FINANCIAL OFFICER,P - Purchase,24.76,4040,4040,New,100030,False
 2026-12-01,17:38,2026-11-30,FFLNC,,Bulls Herman E,Director,P - Purchase,5.27,25000,194550,+15%,131750,False
 2026-12-01,17:36,2026-11-30,TTRMD,,Smith Simon Mackenzie,Director,P - Purchase,34.76,2891,2891,New,100491,False
+2026-12-04,17:50,2026-12-02,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.19,18675,11958780,0%,59517,False
+2026-12-04,17:21,2026-12-03,LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima,Mindlin Marcos Marcelo,Dir,P - Purchase,90892.20,346,345917,0%,31441167,False
+2026-12-04,17:19,2026-12-02,PLBY,"Playboy, Inc.",Docler Holding S.A R.L.,"Dir, 10%",P - Purchase,1.30,1233000,24105391,+5%,1604339,False
+2026-12-04,17:13,2026-12-04,FUN,Six Flags Entertainment Corporation/New,Jaffer Rehan,Dir,P - Purchase,11.88,155000,8600000,+2%,1841400,False
+2026-12-04,16:58,2026-12-03,RELY,"Remitly Global, Inc.",Smyth Margaret Mary,Dir,P - Purchase,22.80,4384,92938,+5%,99955,True
+2026-12-04,16:57,2026-11-30,AUGO,Aura Minerals Inc.,Fenn Richmond Lee,Dir,P - Purchase,67.53,1000,3500,+40%,67530,False
+2026-12-04,16:47,2026-12-04,XRN,Chiron Real Estate Inc.,Whitlock Matthew Fitzsimmons,Chief Investment Officer,P - Purchase,33.53,1000,3000,+50%,33530,True
+2026-12-04,16:40,2026-12-02,XRN,Chiron Real Estate Inc.,Fitzgerald Charles,Dir,P - Purchase,32.51,40125,179018,+29%,1304440,True
+2026-12-04,16:35,2026-12-02,XRN,Chiron Real Estate Inc.,Decker Mark Okey Jr,"CEO, Pres",P - Purchase,32.18,3000,81603,+4%,96551,True
+2026-12-04,16:31,2026-12-02,CTEV,Claritev Corp,Ares Management LLC,10%,P - Purchase,20.50,200000,2263105,+10%,4100000,True
+2026-12-04,16:30,2026-12-02,VANI,"Vivani Medical, Inc.",Williams Gregg,"Dir, 10%",P - Purchase,1.36,184492,47662432,0%,250158,False
+2026-12-04,16:30,2026-12-02,MLP,Maui Land & Pineapple Co Inc,Case Stephen M,"Dir, 10%",P - Purchase,14.57,4000,12072821,0%,58280,False
+2026-12-04,16:30,2026-12-01,DCM,"Defi Capital Markets, Inc.",Ault Milton C III,"Dir, 10%",P - Purchase,3.70,13230,1234487,+1%,48911,False
+2026-12-04,16:25,2026-12-03,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,139.85,13400,490340,+3%,1874025,False
+2026-12-04,16:12,2026-12-03,HSIC,Henry Schein Inc,Daniel William K,Dir,P - Purchase,83.31,10000,37641,+36%,833130,False
+2026-12-04,16:05,2026-12-02,WSBK,"Winchester Bancorp, Inc./Md/",Snow John Ingalls III,Dir,P - Purchase,13.85,2820,28255,+11%,39066,False
+2026-12-04,16:05,2026-12-02,ECVT,Ecovyst Inc.,Althoff Donald L.,Dir,P - Purchase,9.94,10080,68456,+17%,100165,True
+2026-12-04,16:05,2026-12-03,FISI,Financial Institutions Inc,Holliday Susan R,Dir,P - Purchase,37.92,1000,44678,+2%,37921,False
+2026-12-04,15:12,2026-11-27,CRESY,Cresud Inc,Elsztain Alejandro Gustavo,Dir,P - Purchase,0.85,67045,7631192,+1%,56991,False
+2026-12-04,14:01,2026-12-03,NBBK,"Nb Bancorp, Inc.",Campanelli Joseph P,"Pres, CEO",P - Purchase,20.72,5000,489687,+1%,103600,False
+2026-12-04,12:43,2026-12-03,CWBC,Community West Bancshares,Bartlein Robert,Dir,P - Purchase,23.36,4000,452696,+1%,93450,True
+2026-12-04,06:21,2026-12-02,BZUN,Baozun Inc.,Qiu Wenbin,CEO,P - Purchase,3.00,13300,1722572,+1%,39835,True
+2026-12-04,06:00,2026-12-03,NTHI,"Neonc Technologies Holdings, Inc.",Heshmatpour Amir F,"CEO, Pres, 10%",P - Purchase,3.37,24000,7897140,0%,80921,False
