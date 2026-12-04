@@ -13000,7 +13000,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-30,16:06,2026-11-25,DRIO,Dariohealth Corp.,Matheis Dennis,Dir,P - Purchase,1.61,25000,112026,+29%,40297,True
 2026-11-30,16:05,2026-11-25,INR,"Infinity Natural Resources, Inc.",Cobb Steven Barrow,Dir,P - Purchase,11.15,11500,11500,New,128189,True
 2026-11-30,16:03,2026-11-27,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,149.27,13400,436740,+3%,2000185,False
-2026-11-30,16:02,2026-11-27,FIVN,"Five9, Inc.",Mathradas Amit,CEO,P - Purchase,24.13,61957,778700,+9%,1495022,False
+2026-11-30,16:02,2026-11-27,FIVN,"Five9, Inc.",Mathradas Amit,CEO,P - Purchase,24.13,61957,778700,+9%,1495022,True
 2026-11-30,16:00,2026-11-06,PRFX,Prf Technologies Ltd.,Geller Ehud,Exec COB,P - Purchase,0.92,100000,100000,New,92300,True
 2026-11-30,16:00,2026-11-25,AVD,American Vanguard Corp,Gottschalk Patrick E,Dir,P - Purchase,0.75,45500,459077,+11%,34125,False
 2026-11-30,16:00,2026-11-25,CUE,"Cue Biopharma, Inc.",Sarraf Pasha,Dir,P - Purchase,7.23,13695,42890,+47%,99015,False
@@ -13016,7 +13016,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-01,17:36,2026-11-30,TRMD,Torm Plc,Smith Simon Mackenzie,Dir,P - Purchase,34.76,2891,2891,New,100491,False
 2026-12-01,17:12,2026-11-30,APLD,Applied Digital Corp.,Miller Douglas S,Dir,P - Purchase,13.79,20000,219309,+10%,275800,True
 2026-12-01,17:02,2026-12-01,BKD,Brookdale Senior Living Inc.,Fioravanti Mark,Dir,P - Purchase,9.22,50000,73095,+216%,460760,True
-2026-12-01,17:00,2026-12-01,BMNR,"Bitmine Immersion Technologies, Inc.",Lee Thomas Jong,Exec COB,P - Purchase,14.24,6944,724188,+1%,98880,False
+2026-12-01,17:00,2026-12-01,BMNR,"Bitmine Immersion Technologies, Inc.",Lee Thomas Jong,Exec COB,P - Purchase,14.24,6944,724188,+1%,98880,True
 2026-12-01,16:55,2026-12-01,BKD,Brookdale Senior Living Inc.,Stengle Nikolas W,CEO,P - Purchase,9.10,10500,261594,+4%,95550,True
 2026-12-01,16:52,2026-11-30,TMS,Teamshares Inc,Moore Evan Charles,Dir,P - Purchase,4.28,28516,178675,+19%,122048,True
 2026-12-01,16:47,2026-11-27,TMS,Teamshares Inc,Shiiba Kevin Rikio,CTO,P - Purchase,4.24,122000,898973,+16%,517085,True
@@ -13063,10 +13063,46 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-02,14:17,2023-07-13,GWRS,"Global Water Resources, Inc.",Cohn Andrew M.,Dir,P - Purchase,13.11,5600,2775628,0%,73416,False
 2026-12-02,13:43,2026-11-30,STXS,"Stereotaxis, Inc.",Shamir Nachum,Dir,P - Purchase,0.96,47750,227077,+27%,45792,True
 2026-12-02,13:37,2026-12-02,CWBC,Community West Bancshares,Gill Jagroop,Dir,P - Purchase,23.95,6500,606567,+1%,155675,True
-2026-12-02,13:10,2026-12-02,GPRE,Green Plains Inc.,Sweeney Patrick Francis,Dir,P - Purchase,11.76,9000,60738,+17%,105840,False
+2026-12-02,13:10,2026-12-02,GPRE,Green Plains Inc.,Sweeney Patrick Francis,Dir,P - Purchase,11.76,9000,60738,+17%,105840,True
 2026-12-02,12:28,2026-11-30,BBCI,Bradbury Capital Inc.,Loo See Yuen,"CEO, 10%",P - Purchase,3.41,85000,14987295,+1%,289550,False
 2026-12-02,10:18,2026-11-30,XBIT,Xbiotech Inc.,Kuendig Thomas Martin,Dir,P - Purchase,2.15,54096,400000,+16%,116495,False
 2026-12-02,10:17,2026-12-02,GRML,Greenland Mines Ltd,Leblanc Jeff,CFO,P - Purchase,4.31,8000,118406,+7%,34480,False
 2026-12-02,09:25,2026-12-01,CADL,"Candel Therapeutics, Inc.",Manning Paul B,Dir,P - Purchase,2.40,125000,5873279,+2%,300000,False
 2026-12-02,08:16,2026-11-30,ACCS,Access Newswire Inc.,Balbirnie Brian R,"Dir, CEO, 10%",P - Purchase,3.63,12500,657167,+2%,45375,False
 2026-12-02,06:09,2026-11-30,BZUN,Baozun Inc.,Qiu Wenbin,CEO,P - Purchase,2.95,13500,1709272,+1%,39890,True
+2026-12-03,21:20,2026-12-01,JBS,Jbs N.V.,Batista Wesley Mendonca,Dir,P - Purchase,12.35,384300,33290363,+1%,4746105,True
+2026-12-03,21:19,2026-12-01,JBS,Jbs N.V.,Batista Joesley Mendonca,Dir,P - Purchase,12.35,384300,33290363,+1%,4746105,True
+2026-12-03,20:04,2026-11-30,FBDT,"First Breach, Inc.",Basolis Elbert G Jr,Dir,P - Purchase,1.00,2000000,11260378,+22%,2000000,False
+2026-12-03,19:11,2026-12-02,BHR,Braemar Hotels & Resorts Inc.,Hirsch Daniel J.,Dir,P - Purchase,1.85,50000,50000,New,92450,True
+2026-12-03,19:00,2026-12-01,API,"Agora, Inc.",Zhao Bin,CEO,P - Purchase,3.37,118561,86070465,0%,400024,False
+2026-12-03,18:27,2026-12-02,ABTC,American Bitcoin Corp.,Busch Richard,Dir,P - Purchase,5.98,45000,168264,+37%,269082,True
+2026-12-03,18:26,2026-12-02,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,149.11,13400,476940,+3%,1998034,False
+2026-12-03,17:29,2026-12-01,LEE,"Lee Enterprises, Inc",Hoffmann David Henry,"Dir, 10%",P - Purchase,7.09,30087,12292119,0%,213217,False
+2026-12-03,17:19,2026-12-01,RMIX,"Suncrete, Inc.",Fleming Ned N III,"Dir, 10%",P - Purchase,6.19,5000,50000,+11%,30950,True
+2026-12-03,17:15,2026-12-01,FUN,Six Flags Entertainment Corporation/New,Jaffer Rehan,Dir,P - Purchase,11.82,345000,8445000,+4%,4079050,False
+2026-12-03,17:03,2026-12-02,FIVN,"Five9, Inc.",Ramakrishna Sudhakar,Dir,P - Purchase,26.25,11000,32336,+52%,288750,True
+2026-12-03,16:49,2026-12-03,IBCP,Independent Bank Corp /Mi/,Mohr Gavin A.,EVP,P - Purchase,33.93,1000,29321,+4%,33928,False
+2026-12-03,16:18,2026-12-01,PETS,Petmed Express Inc,Nina Capital Holdings Inc.,10%,P - Purchase,0.82,50000,2650000,+2%,41165,False
+2026-12-03,16:15,2026-12-02,JMSB,"John Marshall Bancorp, Inc.",Kinney Jonathan Craig,Dir,P - Purchase,22.54,2407,617958,0%,54254,False
+2026-12-03,16:15,2026-12-03,CGON,"Cg Oncology, Inc.",Kuan Arthur,CEO,P - Purchase,85.32,20000,248916,+9%,1706400,False
+2026-12-03,16:10,2026-12-02,KRT,Karat Packaging Inc.,Yu Alan,"CEO, 10%",P - Purchase,34.73,32738,6129919,+1%,1136975,False
+2026-12-03,16:05,2026-12-01,BNGO,"Bionano Genomics, Inc.",Luderer Albert,Interim Chief Exec,P - Purchase,0.87,127439,135439,>999%,110999,False
+2026-12-03,16:05,2026-12-03,BCML,Baycom Corp,Laverne Robert G.,Dir,P - Purchase,29.68,2000,96928,+2%,59360,True
+2026-12-03,16:05,2026-12-01,ADEA,Adeia Inc.,Moloney Daniel M,Dir,P - Purchase,16.27,10000,127190,+9%,162700,True
+2026-12-03,16:05,2026-12-02,ADEA,Adeia Inc.,Vij Sandeep,Dir,P - Purchase,16.11,6100,27090,+29%,98271,True
+2026-12-03,16:00,2026-11-30,NTRP,"Nexttrip, Inc.",Kerby William,CEO,P - Purchase,0.93,1107526,2762428,+67%,1029999,False
+2026-12-03,15:58,2026-12-02,URSB,"Ursb Bancorp, Inc.",Totten Kenneth R.,"Pres, CEO",P - Purchase,14.92,21516,41312,+109%,321068,False
+2026-12-03,15:31,2026-12-02,COSM,Cosmos Health Inc.,Siokas Grigorios,"CEO, 10%",P - Purchase,2.74,60219,790115,+8%,165000,False
+2026-12-03,15:09,2026-12-01,NTZ,Natuzzi S P A,Natuzzi Pasquale,Dir,P - Purchase,0.41,49115910,80083431,+159%,20196462,False
+2026-12-03,14:00,2026-12-02,NTB,Bank of N.T. Butterfield & Son Ltd,Lynch Mark T,Dir,P - Purchase,53.70,5000,250972,+2%,268500,False
+2026-12-03,13:41,2026-12-01,NMCO,Nuveen Municipal Credit Opportunities Fund,Bank of America Corp /de/,10%,P - Purchase,8.65,4591,0,-100%,39712,False
+2026-12-03,08:45,2026-12-02,BMNR,"Bitmine Immersion Technologies, Inc.",Sechan II Robert J,Dir,P - Purchase,14.24,7017,59903,+13%,99887,True
+2026-12-03,08:36,2026-12-02,GPRE,Green Plains Inc.,Grassi Carl J.,Dir,P - Purchase,11.69,10000,55355,+22%,116900,True
+2026-12-03,08:35,2026-12-02,GPRE,Green Plains Inc.,Havasi Imre,"SVP Trading, Commercial Ops",P - Purchase,11.74,8983,79983,+13%,105460,True
+2026-12-03,08:32,2026-12-02,GPRE,Green Plains Inc.,Osowski Chris,"Pres, CEO",P - Purchase,11.66,4287,230688,+2%,49986,True
+2026-12-03,08:31,2026-12-02,GPRE,Green Plains Inc.,Anderson James D,Dir,P - Purchase,11.87,5000,137150,+4%,59350,True
+2026-12-03,07:52,2026-12-02,OXBR,Oxbridge Re Holdings Ltd,Timothy Wrendon,"CFO, Secretary",P - Purchase,0.53,79250,259280,+44%,42375,True
+2026-12-03,07:48,2026-12-02,OXBR,Oxbridge Re Holdings Ltd,Madhu Sanjay,"CEO, Pres",P - Purchase,0.49,100000,604910,+20%,49220,True
+2026-12-03,06:30,2026-12-02,ABTC,American Bitcoin Corp.,Mateen Justin,Dir,P - Purchase,5.98,675000,1167297,+137%,4038593,True
+2026-12-03,06:26,2026-12-01,BZUN,Baozun Inc.,Wu Junhua,Chief Strategy Officer,P - Purchase,2.94,10000,319170,+3%,29400,True
+2026-12-03,06:10,2026-12-01,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.13,1148000,84660620,+1%,149986,False
