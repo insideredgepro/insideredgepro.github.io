@@ -18,7 +18,7 @@
     "amount": "$1K\u2013$15K",
     "owner": "Spouse",
     "comment": "Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.",
-    "scraped_at": "2026-12-07T04:55:01.681361+00:00"
+    "scraped_at": "2026-12-07T17:10:02.144460+00:00"
   },
   {
     "id": "20003804541",
@@ -210,6 +210,27 @@
     "scraped_at": "2026-12-07T04:55:01.681392+00:00"
   },
   {
+    "id": "20003804550",
+    "politician_name": "Lloyd Doggett",
+    "party": "Democrat",
+    "chamber": "House",
+    "state": "TX",
+    "company": "The Procter & Gamble Co",
+    "ticker": "PG:US",
+    "sector": "consumer-staples",
+    "transaction_type": "BUY",
+    "tx_type_extended": "",
+    "traded_on": "2026-11-16",
+    "trade_published": "2026-12-07",
+    "filed_after_days": "18",
+    "price": "$173.02",
+    "value": 8000,
+    "amount": "$1K\u2013$15K",
+    "owner": "Not Disclosed",
+    "comment": "Description: Automatic reinvestment of dividends earned.",
+    "scraped_at": "2026-12-07T17:10:02.144421+00:00"
+  },
+  {
     "id": "20003804261",
     "politician_name": "Edward Case",
     "party": "Democrat",
@@ -229,6 +250,27 @@
     "owner": "Spouse",
     "comment": "Description: Automatic stock dividend reinvestment",
     "scraped_at": "2026-11-24T04:55:02.261289+00:00"
+  },
+  {
+    "id": "20003804552",
+    "politician_name": "George Kelly",
+    "party": "Republican",
+    "chamber": "House",
+    "state": "PA",
+    "company": "McDonald's Corp",
+    "ticker": "MCD:US",
+    "sector": "consumer-discretionary",
+    "transaction_type": "SELL",
+    "tx_type_extended": "",
+    "traded_on": "2026-11-12",
+    "trade_published": "2026-12-07",
+    "filed_after_days": "22",
+    "price": "$273.63",
+    "value": 8000,
+    "amount": "$1K\u2013$15K",
+    "owner": "Spouse",
+    "comment": "Subholding Of: Victoria Kelly Trust ICA",
+    "scraped_at": "2026-12-07T17:10:02.144410+00:00"
   },
   {
     "id": "20003804249",
@@ -291,7 +333,7 @@
     "amount": "$1K\u2013$15K",
     "owner": "Spouse",
     "comment": "Subholding Of: RBC Wealth Management > RBC 4 Description: Independent professionally managed account.",
-    "scraped_at": "2026-12-07T04:55:01.681368+00:00"
+    "scraped_at": "2026-12-07T17:10:02.144465+00:00"
   },
   {
     "id": "20003804539",
@@ -312,7 +354,7 @@
     "amount": "$15K\u2013$50K",
     "owner": "Spouse",
     "comment": "Subholding Of: RBC Wealth Management > IRA Description: Independent professionally managed account.",
-    "scraped_at": "2026-12-07T04:55:01.681374+00:00"
+    "scraped_at": "2026-12-07T17:10:02.144470+00:00"
   },
   {
     "id": "20003804543",
@@ -1342,6 +1384,27 @@
     "owner": "Spouse",
     "comment": "Ritu Ahuja 1994 Trust",
     "scraped_at": "2026-11-19T03:30:39.843588+00:00"
+  },
+  {
+    "id": "20003804553",
+    "politician_name": "William Steube",
+    "party": "Republican",
+    "chamber": "House",
+    "state": "FL",
+    "company": "Pinnacle Financial Partners Inc",
+    "ticker": "PNFP:US",
+    "sector": "financials",
+    "transaction_type": "SELL",
+    "tx_type_extended": "",
+    "traded_on": "2026-10-29",
+    "trade_published": "2026-12-07",
+    "filed_after_days": "36",
+    "price": "$101.71",
+    "value": 32500,
+    "amount": "$15K\u2013$50K",
+    "owner": "Spouse",
+    "comment": "Subholding Of: INVESTMENT",
+    "scraped_at": "2026-12-07T17:10:02.144375+00:00"
   },
   {
     "id": "10000067059",
