@@ -13308,7 +13308,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-08,16:56,2026-12-08,STEX,Streamex Corp.,Lekstrom Morgan Lee,Dir,P - Purchase,0.21,170000,616741,+38%,35700,False
 2026-12-08,16:56,2026-12-04,RIG,Transocean Ltd.,Mohn Frederik Wilhelm,Dir,P - Purchase,4.89,1000000,97653798,+1%,4890000,False
 2026-12-08,16:40,2026-12-08,ETD,Ethan Allen Interiors Inc,Oreilly Lindsay,Dir,P - Purchase,14.40,5000,42565,+13%,71975,True
-2026-12-08,16:30,2026-12-07,BUSE,First Busey Corp /Nv/,Phillips Scott A.,Chief Accounting Officer,P - Purchase,25.30,1000,29757,+3%,25300,False
+2026-12-08,16:30,2026-12-07,BUSE,First Busey Corp /Nv/,Phillips Scott A.,Chief Accounting Officer,P - Purchase,25.30,1000,29757,+3%,25300,True
 2026-12-08,16:30,2026-12-04,DCM,"Defi Capital Markets, Inc.",Ault Milton C III,"Dir, 10%",P - Purchase,3.82,9936,1244423,+1%,37909,False
 2026-12-08,16:30,2026-12-04,MLP,Maui Land & Pineapple Co Inc,Case Stephen M,"Dir, 10%",P - Purchase,14.37,4000,12076821,0%,57480,False
 2026-12-08,16:29,2026-12-07,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,138.59,13400,517140,+3%,1857097,False
@@ -13559,10 +13559,10 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-15,16:14,2026-12-15,CAPL,Crossamerica Partners LP,Valosky Kenneth G,Dir,P - Purchase,16.17,6025,32983,+22%,97400,True
 2026-12-15,16:12,2026-12-15,CAPL,Crossamerica Partners LP,Kim Mickey,Dir,P - Purchase,15.88,6000,39998,+18%,95250,True
 2026-12-15,16:09,2026-12-14,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,125.93,13400,584140,+2%,1687443,False
-2026-12-15,16:08,2026-12-11,TFIN,"Triumph Financial, Inc.",Sepulveda Carlos M,Dir,P - Purchase,49.91,30000,371003,+9%,1497300,False
+2026-12-15,16:08,2026-12-11,TFIN,"Triumph Financial, Inc.",Sepulveda Carlos M,Dir,P - Purchase,49.91,30000,371003,+9%,1497300,True
 2026-12-15,16:05,2026-12-11,PROK,Prokidney Corp.,Legorreta Pablo G.,"Dir, 10%",P - Purchase,1.18,24364405,46982314,+108%,28749998,True
 2026-12-15,16:00,2026-12-15,VOGX,"Vogenx, Inc.",Toombs Kenneth John,Dir,P - Purchase,14.00,10000,10000,New,140000,False
-2026-12-15,15:55,2026-12-15,AOMC,Odyssey Marine Exploration Inc,Justh Mark B,CEO,P - Purchase,7.34,17000,2264724,+1%,124773,False
+2026-12-15,15:55,2026-12-15,AOMC,Odyssey Marine Exploration Inc,Justh Mark B,CEO,P - Purchase,7.34,17000,2264724,+1%,124773,True
 2026-12-15,15:11,2026-12-14,GROV,"Grove Collaborative Holdings, Inc.",Karp Jason H.,Dir,P - Purchase,0.40,125000,2031110,+7%,49775,False
 2026-12-15,15:02,2026-12-15,CHMG,Chemung Financial Corp,Streeter Jeffrey B,Dir,P - Purchase,70.00,914,40247,+2%,63976,False
 2026-12-15,14:52,2026-12-14,CAPL,Crossamerica Partners LP,Topper Joseph V. Jr.,"Dir, 10%",P - Purchase,15.68,12122,1871572,+1%,190073,True
@@ -13592,3 +13592,43 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-16,07:33,2026-12-14,MTDR,Matador Resources Co,Foran Joseph Wm,"COB, CEO",P - Purchase,42.33,4500,5521000,0%,190475,True
 2026-12-16,07:16,2026-12-15,BRSL,Brightstar Lottery Plc,Drago Enrico,Dir,P - Purchase,8.76,450000,512186,+724%,3943800,False
 2026-12-16,06:15,2026-12-14,BZUN,Baozun Inc.,Qiu Wenbin,CEO,P - Purchase,3.28,12100,1773072,+1%,39628,True
+2026-12-16,17:45,2026-12-15,BUSE,First Busey Corp /Nv/,Jensen Karen M,Dir,P - Purchase,24.20,5000,95940,+5%,121000,True
+2026-12-16,17:42,2026-12-11,OXM,Oxford Industries Inc,Ruperto Frank A,EVP,P - Purchase,25.11,10650,10650,New,267471,True
+2026-12-16,17:37,2026-12-16,AOMC,Odyssey Marine Exploration Inc,Albanese Tom,Dir,P - Purchase,7.20,6950,1072984,+1%,50040,True
+2026-12-16,17:36,2026-12-14,NTRS,Northern Trust Corp,Smith David Byron Jr,Dir,P - Purchase,155.85,3230,1071705,0%,503396,False
+2026-12-16,17:35,2026-12-14,INTR,"Inter & Co, Inc.",Horacio Stel Santiago,CFO,P - Purchase,3.98,37939,37939,New,150819,False
+2026-12-16,17:30,2026-12-15,KDP,Keurig Dr Pepper Inc.,Newlands William A,Dir,P - Purchase,32.33,10000,10000,New,323300,False
+2026-12-16,17:30,2026-12-15,ATEC,"Alphatec Holdings, Inc.",Pelizzon David R,Dir,P - Purchase,7.31,35000,10808884,0%,255850,False
+2026-12-16,17:27,2026-12-16,TMC,Tmc the Metals Co Inc.,Hess Michael Bernard,Dir,P - Purchase,1.89,1000000,12070863,+9%,1894700,True
+2026-12-16,17:23,2026-12-15,SIF,Sifco Industries Inc,"Topline Capital Partners, LP",10%,P - Purchase,18.42,114362,818665,+16%,2106371,True
+2026-12-16,17:21,2026-12-14,CLBK,"Columbia Financial, Inc./Md/",Stahlin Paul,Dir,P - Purchase,10.09,8000,65000,+14%,80720,False
+2026-12-16,17:08,2026-12-14,LFMD,"Lifemd, Inc.",Kavthekar Atul,CFO,P - Purchase,1.47,17031,354531,+5%,25034,True
+2026-12-16,17:07,2026-12-15,SIF,Sifco Industries Inc,"Topline Capital Management, LLC",See Explanation in Footnotes,P - Purchase,18.42,114362,818665,+16%,2106371,True
+2026-12-16,16:51,2026-12-14,AMS,American Shared Hospital Services,Stachowiak Raymond C,"Exec COB, 10%",P - Purchase,0.96,70496,2407483,+3%,67616,False
+2026-12-16,16:48,2026-12-15,TYGO,"Tigo Energy, Inc.",Roeschlein Bill,CFO,P - Purchase,0.34,180000,838647,+27%,61830,False
+2026-12-16,16:46,2026-12-15,ITIC,Investors Title Co,"Parker, Jr. Elton C.",Dir,P - Purchase,225.00,212,4866,+5%,47700,False
+2026-12-16,16:30,2026-12-14,DCM,"Defi Capital Markets, Inc.",Ault Milton C III,"Dir, 10%",P - Purchase,3.85,10614,1262279,+1%,40912,False
+2026-12-16,16:30,2026-12-14,MLP,Maui Land & Pineapple Co Inc,Case Stephen M,"Dir, 10%",P - Purchase,14.74,4000,12088821,0%,58960,False
+2026-12-16,16:30,2026-12-14,LX,Lexinfintech Holdings Ltd.,Xiao Wenjie,CEO,P - Purchase,0.85,232381,7343608,+3%,196398,False
+2026-12-16,16:28,2026-12-15,OXM,Oxford Industries Inc,Chubb Thomas Caldecot III,"CEO, Pres",P - Purchase,24.17,2500,179666,+1%,60425,True
+2026-12-16,16:21,2026-12-14,DCGO,Docgo Inc.,Travers James M,Dir,P - Purchase,0.19,150000,782027,+24%,28500,False
+2026-12-16,16:16,2026-12-15,MIND,"Mind Technology, Inc",Blum Peter H,Dir,P - Purchase,3.48,25000,15000,-250%,86900,False
+2026-12-16,16:15,2026-12-15,TFIN,"Triumph Financial, Inc.",Sepulveda Carlos M,Dir,P - Purchase,47.38,2000,373003,+1%,94750,True
+2026-12-16,16:15,2026-12-16,AEYE,Audioeye Inc,Hawkins James B,Dir,P - Purchase,12.70,2000,253684,+1%,25400,False
+2026-12-16,16:15,2026-12-14,TFIN,"Triumph Financial, Inc.",Anderson Charles Albert,Dir,P - Purchase,48.77,14400,139228,+12%,702288,True
+2026-12-16,16:15,2026-12-16,APA,Apa Corp,Joung Chansoo,Dir,P - Purchase,38.09,30000,277150,+12%,1142700,False
+2026-12-16,16:15,2026-12-14,TEN,Tsakos Energy Navigation Ltd,Tsakos Nikolaos,CEO,P - Purchase,42.58,10000,5113802,0%,425808,False
+2026-12-16,16:13,2026-12-14,OSTX,Os Therapies Inc,McKean-Dieser Avril Suzette,Dir,P - Purchase,0.90,56400,61400,>999%,50568,True
+2026-12-16,16:10,2026-12-14,NXGL,"Nexgel, Inc.",Kieser Brian Joseph,Interim CEO,P - Purchase,5.50,202693,22271,-112%,1114812,False
+2026-12-16,16:06,2026-12-15,OPEN,Opendoor Technologies Inc.,Nejatian Kasra,CEO,P - Purchase,0.88,229886,83154345,0%,203219,False
+2026-12-16,16:05,2026-12-16,FBNC,First Bancorp /Nc/,Hans Peter,Dir,P - Purchase,53.46,934,1797,+108%,49932,False
+2026-12-16,16:05,2026-12-15,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,123.73,13400,597540,+2%,1657967,False
+2026-12-16,16:05,2026-12-16,FISI,Financial Institutions Inc,Birmingham Martin Kearney,"Pres, CEO",P - Purchase,34.24,1000,161560,+1%,34240,True
+2026-12-16,16:05,2026-12-16,FISI,Financial Institutions Inc,Schrader Robert L.,Dir,P - Purchase,34.27,1500,4143,+57%,51412,True
+2026-12-16,16:04,2026-12-14,BG,Bunge Global Sa,Isman Adrian,Dir,P - Purchase,87.75,800,5843,+16%,70200,False
+2026-12-16,16:04,2026-12-15,CAPL,Crossamerica Partners LP,Topper Joseph V. Jr.,"Dir, 10%",P - Purchase,15.74,18448,1890020,+1%,290298,True
+2026-12-16,15:50,2026-12-14,DLHC,Dlh Holdings Corp.,Johnbull Kathryn M.,"CEO, Pres",P - Purchase,1.73,35000,730333,+5%,60390,True
+2026-12-16,15:49,2026-12-14,DLHC,Dlh Holdings Corp.,Oroho Steven Vincent Jr,CFO,P - Purchase,1.59,24000,66595,+56%,38160,True
+2026-12-16,13:53,2026-12-15,LFMD,"Lifemd, Inc.",Schreiber Justin,"COB, CEO",P - Purchase,1.51,75000,2778715,+3%,113520,True
+2026-12-16,12:41,2026-12-14,RBCAA,Republic Bancorp Inc /Ky/,Trager Steve,"Exec CHAIR, CEO, 10%",P - Purchase,77.78,595852,4648457,+15%,46345351,False
+2026-12-16,11:01,2026-12-14,MYE,Myers Industries Inc,Ludwig Helmuth,Dir,P - Purchase,25.91,2000,20571,+11%,51820,False
