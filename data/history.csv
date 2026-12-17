@@ -13433,7 +13433,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-11,21:00,2026-12-10,API,"Agora, Inc.",Zhao Bin,CEO,P - Purchase,3.42,60080,86285805,0%,205576,False
 2026-12-11,18:50,2026-12-11,AEYE,Audioeye Inc,Hawkins James B,Dir,P - Purchase,12.75,6000,251684,+2%,76520,False
 2026-12-11,18:20,2026-12-09,OIG,Orion180 Insurance Group Inc.,Deutsch Robert V,Dir,P - Purchase,10.05,10000,35002,+40%,100500,False
-2026-12-11,17:54,2026-12-09,NKLR,Terra Innovatum Global N.V.,Petruzzi Alessandro,"CEO, 10%",P - Purchase,1.22,608000,48208000,+1%,740583,False
+2026-12-11,17:54,2026-12-09,NKLR,Terra Innovatum Global N.V.,Petruzzi Alessandro,"CEO, 10%",P - Purchase,1.22,608000,48208000,+1%,740583,True
 2026-12-11,17:36,2026-12-09,LEE,"Lee Enterprises, Inc",Hoffmann David Henry,"Dir, 10%",P - Purchase,7.53,34608,12359828,0%,260714,False
 2026-12-11,17:23,2026-12-10,SSII,"Ss Innovations International, Inc.",Adams Timothy P.,Dir,P - Purchase,1.23,29298,5425398,+1%,35908,False
 2026-12-11,17:21,2026-12-10,METC,"Ramaco Resources, Inc.",Jenkins Evan H,"Dir, CAO,, Secretary",P - Purchase,5.57,8972,33255,+37%,49973,False
@@ -13551,7 +13551,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-15,16:30,2026-12-11,FLNT,"Fluent, Inc.",Geygan James,"Dir, 10%",P - Purchase,3.10,12791,3251611,0%,39643,True
 2026-12-15,16:23,2026-12-11,HOOD,"Robinhood Markets, Inc.",Malka Meyer,Dir,P - Purchase,67.31,222000,8468284,+3%,14941777,False
 2026-12-15,16:20,2026-12-11,MBWM,Mercantile Bank Corp,Sparks Amy L,Dir,P - Purchase,53.72,930,7497,+14%,49955,False
-2026-12-15,16:15,2026-12-14,CE,Celanese Corp,Murray Mark Christopher,SVP - Acetyls,P - Purchase,41.55,1200,31632,+4%,49854,False
+2026-12-15,16:15,2026-12-14,CE,Celanese Corp,Murray Mark Christopher,SVP - Acetyls,P - Purchase,41.55,1200,31632,+4%,49854,True
 2026-12-15,16:15,2026-12-14,MIND,"Mind Technology, Inc",Blum Peter H,Dir,P - Purchase,3.50,10953,953,-110%,38288,False
 2026-12-15,16:15,2026-12-14,WAL,Western Alliance Bancorporation,Gibbons Dale,"Vice Chair, CBO, Deposits",P - Purchase,61.78,4000,271705,+1%,247120,False
 2026-12-15,16:15,2026-12-14,GLBS,Globus Maritime Ltd,Feidakis Georgios,Dir,P - Purchase,2.63,32163,6700796,0%,84589,False
@@ -13632,3 +13632,17 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-16,13:53,2026-12-15,LFMD,"Lifemd, Inc.",Schreiber Justin,"COB, CEO",P - Purchase,1.51,75000,2778715,+3%,113520,True
 2026-12-16,12:41,2026-12-14,RBCAA,Republic Bancorp Inc /Ky/,Trager Steve,"Exec CHAIR, CEO, 10%",P - Purchase,77.78,595852,4648457,+15%,46345351,False
 2026-12-16,11:01,2026-12-14,MYE,Myers Industries Inc,Ludwig Helmuth,Dir,P - Purchase,25.91,2000,20571,+11%,51820,False
+2026-12-16,21:36,2026-12-14,LOBO,Lobo Technologies Ltd.,Xu Huajian,"CEO, COB, 10%",P - Purchase,0.44,5000000,5309032,>999%,2200000,False
+2026-12-16,21:35,2026-12-16,REI,"Ring Energy, Inc.",McKinney Paul D.,"CEO, COB",P - Purchase,0.91,50000,4258463,+1%,45635,True
+2026-12-16,21:15,2026-12-14,NMM,Navios Maritime Partners L.P.,Frangou Angeliki,"See Remarks, 10%",P - Purchase,83.44,13868,5828005,0%,1157199,False
+2026-12-16,20:50,2026-12-14,API,"Agora, Inc.",Zhao Bin,CEO,P - Purchase,3.54,43313,86329118,0%,153227,False
+2026-12-16,20:31,2026-12-15,CE,Celanese Corp,Kyrish Chuck,"SVP, CFO",P - Purchase,41.51,3000,32114,+10%,124515,True
+2026-12-16,19:18,2026-12-15,NREF,"Nexpoint Real Estate Finance, Inc.",McGraner Matt,See Remarks,P - Purchase,8.99,22500,342344,+7%,202375,False
+2026-12-16,18:51,2026-12-14,LOGC,Contextlogic Holdings Inc.,Levy Paul S,Dir,P - Purchase,14.79,65443,841782,+8%,967809,True
+2026-12-16,18:48,2026-12-14,LEE,"Lee Enterprises, Inc",Hoffmann David Henry,"Dir, 10%",P - Purchase,7.28,5689,12365517,0%,41416,False
+2026-12-16,18:31,2026-12-14,INFU,"Infusystem Holdings, Inc",Huss Beverly A,Dir,P - Purchase,14.32,14700,23300,+171%,210482,False
+2026-12-16,18:28,2026-12-15,SSB,Southstate Bank Corp,Smith G Stacy,Dir,P - Purchase,85.81,3500,45232,+8%,300320,False
+2026-12-16,18:14,2026-12-09,NKLR,Terra Innovatum Global N.V.,Nineng S.R.L.,"Dir, 10%",P - Purchase,1.22,608000,48208000,+1%,740583,True
+2026-12-16,17:57,2026-12-15,NRIM,Northrim Bancorp Inc,Huston Michael G.,"COB, Pres, CEO",P - Purchase,20.35,2000,100830,+2%,40699,False
+2026-12-16,17:54,2026-12-15,PRPO,"Precipio, Inc.",Cohen David Seth,Dir,P - Purchase,23.75,4880,65781,+8%,115895,False
+2026-12-16,17:54,2026-12-16,ABSI,Absci Corp,Van Houten Frans,Dir,P - Purchase,7.13,50000,123420,+68%,356500,False
