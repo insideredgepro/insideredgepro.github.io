@@ -11770,7 +11770,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-09,16:05,2026-11-06,SOPH,Sophia Genetics Sa,Muken Ross,CEO,P - Purchase,6.86,20000,680391,+3%,137188,True
 2026-11-09,15:54,2026-11-05,CMCO,Columbus McKinnon Corp,Wilson David J.,"Pres, CEO",P - Purchase,16.90,32631,300633,+12%,551349,False
 2026-11-09,15:01,2026-11-05,PAM,Pampa Energy Inc.,Mindlin Damian Miguel,VicePres,P - Purchase,64.37,20000,749545,+3%,1287400,True
-2026-11-09,14:45,2026-11-05,VDTA,Vertical Data Inc.,Hamble International Inc.,10%,P - Purchase,3.00,333294,4136758,+9%,999882,False
+2026-11-09,14:45,2026-11-05,VDTA,Vertical Data Inc.,Hamble International Inc.,10%,P - Purchase,3.00,333294,4136758,+9%,999882,True
 2026-11-09,14:40,2026-11-06,GOOD,Gladstone Commercial Corp,Cooper Arthur S.,"CEO, Pres",P - Purchase,10.15,9853,46893,+27%,99999,True
 2026-11-09,14:37,2026-11-06,GROW,U S Global Investors Inc,Pilecki Derek Steven,Control Person,P - Purchase,2.50,33034,1162333,+3%,82691,True
 2026-11-09,14:29,2026-11-09,EAF,Graftech International Ltd,Shivaram Sachin M,Dir,P - Purchase,10.00,5000,10000,+100%,50000,True
@@ -13503,7 +13503,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-14,16:09,2026-12-11,LENZ,"Lenz Therapeutics, Inc.",Leonard Braden Michael,10%,P - Purchase,2.58,975424,4404312,+28%,2517172,False
 2026-12-14,16:06,2026-12-04,PRFX,Prf Technologies Ltd.,Cohen-Arazi Efraim,Interim CEO,P - Purchase,1.63,28342,78342,+57%,46331,True
 2026-12-14,15:39,2026-12-10,CSANY,Cosan S.A.,Cordes Burkhard Otto,Dir,P - Purchase,3.14,160000,2568942,+7%,502400,False
-2026-12-14,15:14,2026-12-11,NWFL,Norwood Financial Corp,Carroll Joseph W,Dir,P - Purchase,31.84,4000,55471,+8%,127372,False
+2026-12-14,15:14,2026-12-11,NWFL,Norwood Financial Corp,Carroll Joseph W,Dir,P - Purchase,31.84,4000,55471,+8%,127372,True
 2026-12-14,14:05,2026-12-11,MPB,Mid Penn Bancorp Inc,Noone John E,Dir,P - Purchase,31.02,2127,86603,+3%,65979,True
 2026-12-14,13:55,2025-05-09,AZTA,"Azenta, Inc.",Lin Lawrence Y.,"EVP, CFO, Treasurer",P - Purchase,27.00,1000,124698,+1%,27000,True
 2026-12-14,13:49,2026-12-14,CWBC,Community West Bancshares,Bartlein Robert,Dir,P - Purchase,21.90,2000,456696,0%,43800,True
@@ -13654,3 +13654,13 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-17,06:37,2026-12-15,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.13,1413280,91006840,+2%,178356,False
 2026-12-17,06:07,2026-12-16,USAR,"USA Rare Earth, Inc.",Blitzer Michael,Dir,P - Purchase,4.66,600000,2805537,+27%,2796000,False
 2026-12-17,06:05,2026-12-16,XTIA,"Xti Aerospace, Inc.",Evans Allan Thomas,Dir,P - Purchase,0.62,100000,200000,+100%,62000,False
+2026-12-17,15:48,2026-12-16,EML,Eastern Co,Scott Peggy,Dir,P - Purchase,32.51,774,28032,+3%,25163,False
+2026-12-17,15:16,2026-12-16,EQBK,Equity Bancshares Inc,Rogerson Donald Scott,Dir,P - Purchase,41.41,1500,11603,+15%,62115,True
+2026-12-17,15:08,2026-12-16,COSM,Cosmos Health Inc.,Siokas Grigorios,"CEO, 10%",P - Purchase,2.05,36585,945899,+4%,74999,False
+2026-12-17,14:52,2026-12-15,JMIA,Jumia Technologies AG,Hiridjee Hassanein Shahreza,"Dir, 10%",P - Purchase,4.37,300000,13419635,+2%,1312110,False
+2026-12-17,14:40,2026-12-17,GAIIX,Gladstone Alternative Income Fund,Gladstone David,"CEO, 10%",P - Purchase,10.48,29621,1079450,+3%,310430,False
+2026-12-17,14:13,2026-12-15,NWFL,Norwood Financial Corp,Matergia Ralph A,Dir,P - Purchase,30.57,1000,33052,+3%,30570,True
+2026-12-17,13:15,2026-11-02,VDTA,Vertical Data Inc.,Soni Deven,"COB, Pres, CEO, 10%",P - Purchase,3.00,83667,2798501,+3%,251001,True
+2026-12-17,12:54,2026-12-15,TFSL,Tfs Financial Corp,Weir Daniel F,Dir,P - Purchase,14.01,16500,111691,+17%,231165,False
+2026-12-17,11:32,2026-12-15,ASYS,Amtech Systems Inc,Sabol Thomas B,CFO,P - Purchase,12.78,2500,5977,+72%,31942,True
+2026-12-17,11:31,2026-12-15,ASYS,Amtech Systems Inc,Shechter Guy,"Pres, CEO",P - Purchase,12.98,2310,7659,+43%,29984,True
