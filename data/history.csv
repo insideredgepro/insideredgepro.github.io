@@ -13495,7 +13495,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-14,16:33,2026-12-10,UPST,"Upstart Holdings, Inc.",Bernard Peter J,Dir,P - Purchase,16.47,10000,21392,+88%,164680,False
 2026-12-14,16:30,2026-12-10,ARAY,Accuray Inc,Whitters Joseph E,Dir,P - Purchase,4.02,25000,43106,+138%,100575,False
 2026-12-14,16:30,2026-12-10,MLP,Maui Land & Pineapple Co Inc,Case Stephen M,"Dir, 10%",P - Purchase,14.14,4000,12084821,0%,56560,False
-2026-12-14,16:30,2026-12-11,TCBX,"Third Coast Bancshares, Inc.",Caraway Bart,See Remarks,P - Purchase,33.58,1482,173731,+1%,49766,False
+2026-12-14,16:30,2026-12-11,TCBX,"Third Coast Bancshares, Inc.",Caraway Bart,See Remarks,P - Purchase,33.58,1482,173731,+1%,49766,True
 2026-12-14,16:30,2026-12-10,LX,Lexinfintech Holdings Ltd.,Xiao Wenjie,CEO,P - Purchase,0.76,260410,7111227,+4%,197653,False
 2026-12-14,16:20,2026-12-10,ONEW,Onewater Marine Inc.,Singleton Philip Austin Jr.,Exec COB,P - Purchase,8.28,10887,2199559,0%,90144,False
 2026-12-14,16:16,2026-12-10,CELC,Celcuity Inc.,Gryska David W,Dir,P - Purchase,66.93,1270,2163,+142%,85000,False
@@ -13645,7 +13645,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-16,18:14,2026-12-09,NKLR,Terra Innovatum Global N.V.,Nineng S.R.L.,"Dir, 10%",P - Purchase,1.22,608000,48208000,+1%,740583,True
 2026-12-16,17:57,2026-12-15,NRIM,Northrim Bancorp Inc,Huston Michael G.,"COB, Pres, CEO",P - Purchase,20.35,2000,100830,+2%,40699,False
 2026-12-16,17:54,2026-12-15,PRPO,"Precipio, Inc.",Cohen David Seth,Dir,P - Purchase,23.75,4880,65781,+8%,115895,False
-2026-12-16,17:54,2026-12-16,ABSI,Absci Corp,Van Houten Frans,Dir,P - Purchase,7.13,50000,123420,+68%,356500,False
+2026-12-16,17:54,2026-12-16,ABSI,Absci Corp,Van Houten Frans,Dir,P - Purchase,7.13,50000,123420,+68%,356500,True
 2026-12-17,10:46,2026-12-15,NTB,Bank of N.T. Butterfield & Son Ltd,Lynch Mark T,Dir,P - Purchase,50.38,1182,259154,0%,59543,False
 2026-12-17,10:36,2026-12-16,CMCL,Caledonia Mining Corp Plc,Gapare Victor,"Dir, 10%",P - Purchase,17.25,14494,2469616,+1%,249998,True
 2026-12-17,10:27,2026-12-15,CMCL,Caledonia Mining Corp Plc,Chester Adam David Mark,GC,P - Purchase,18.20,1719,30985,+6%,31286,True
@@ -13654,7 +13654,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-17,06:37,2026-12-15,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.13,1413280,91006840,+2%,178356,False
 2026-12-17,06:07,2026-12-16,USAR,"USA Rare Earth, Inc.",Blitzer Michael,Dir,P - Purchase,4.66,600000,2805537,+27%,2796000,False
 2026-12-17,06:05,2026-12-16,XTIA,"Xti Aerospace, Inc.",Evans Allan Thomas,Dir,P - Purchase,0.62,100000,200000,+100%,62000,False
-2026-12-17,15:48,2026-12-16,EML,Eastern Co,Scott Peggy,Dir,P - Purchase,32.51,774,28032,+3%,25163,False
+2026-12-17,15:48,2026-12-16,EML,Eastern Co,Scott Peggy,Dir,P - Purchase,32.51,774,28032,+3%,25163,True
 2026-12-17,15:16,2026-12-16,EQBK,Equity Bancshares Inc,Rogerson Donald Scott,Dir,P - Purchase,41.41,1500,11603,+15%,62115,True
 2026-12-17,15:08,2026-12-16,COSM,Cosmos Health Inc.,Siokas Grigorios,"CEO, 10%",P - Purchase,2.05,36585,945899,+4%,74999,False
 2026-12-17,14:52,2026-12-15,JMIA,Jumia Technologies AG,Hiridjee Hassanein Shahreza,"Dir, 10%",P - Purchase,4.37,300000,13419635,+2%,1312110,False
@@ -13664,3 +13664,29 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-17,12:54,2026-12-15,TFSL,Tfs Financial Corp,Weir Daniel F,Dir,P - Purchase,14.01,16500,111691,+17%,231165,False
 2026-12-17,11:32,2026-12-15,ASYS,Amtech Systems Inc,Sabol Thomas B,CFO,P - Purchase,12.78,2500,5977,+72%,31942,True
 2026-12-17,11:31,2026-12-15,ASYS,Amtech Systems Inc,Shechter Guy,"Pres, CEO",P - Purchase,12.98,2310,7659,+43%,29984,True
+2026-12-17,18:51,2026-12-15,CRK,Comstock Resources Inc,"Jwj Bes, LLC",10%,P - Purchase,9.99,828993,209129077,0%,8281555,False
+2026-12-17,18:47,2026-12-17,LND,Brasilagro - Brazilian Agricultural Real Estate Co,Elsztain Alejandro Gustavo,Dir,P - Purchase,2.81,13713,803276,+2%,38509,False
+2026-12-17,18:28,2026-12-15,SST,"System1, Inc.",Blend L Michael,"CEO, COB",P - Purchase,0.18,225000,225000,New,40388,False
+2026-12-17,18:18,2026-12-16,EML,Eastern Co,Everets John,Dir,P - Purchase,32.51,796,144337,+1%,25878,True
+2026-12-17,18:10,2026-12-15,SJT,San Juan Basin Royalty Trust,Oliver Eric L,10%,P - Purchase,4.29,123122,6541127,+2%,528313,False
+2026-12-17,18:00,2026-12-15,CRGY,Crescent Energy Co,Rowland Marcus C,Dir,P - Purchase,8.90,10000,63946,+19%,88990,False
+2026-12-17,17:59,2026-12-16,JUSH,Jushi Holdings Inc.,Cacioppo James,"CEO, 10%",P - Purchase,0.42,23809524,48267434,+97%,10000000,False
+2026-12-17,17:29,2026-12-15,AKA,A.K.A. Brands Holding Corp.,Long Ciaran Joseph,CEO,P - Purchase,9.63,5187,119264,+5%,49953,False
+2026-12-17,17:18,2026-12-15,LYCA,"Lycia Therapeutics, Inc.",Burroughs Amy L.,Dir,P - Purchase,44.50,11325,11325,New,503963,False
+2026-12-17,17:05,2026-12-17,XPRO,Expro Ltd,Drummond Robert Wayne Jr,Dir,P - Purchase,10.21,10000,105192,+11%,102089,True
+2026-12-17,17:00,2026-12-15,HTLM,Homestolife Ltd,Phua Yong Tat,"Dir, 10%",P - Purchase,0.88,68000,42815250,0%,59840,True
+2026-12-17,17:00,2026-12-15,HTLM,Homestolife Ltd,Phua Yong Pin,"Dir, 10%",P - Purchase,0.88,66500,42812750,0%,58520,True
+2026-12-17,16:58,2026-12-15,PACK,Ranpak Holdings Corp.,Js Capital Management LLC,10%,P - Purchase,3.75,4630292,35161189,+15%,17363595,False
+2026-12-17,16:50,2026-12-17,XPRO,Expro Ltd,Jardon Michael,"Pres, CEO",P - Purchase,10.31,25000,582642,+4%,257625,True
+2026-12-17,16:30,2026-12-15,PYYX,"Pyxus International, Inc.","Owl Creek Asset Management, L.P.",10%,P - Purchase,2.50,5900203,17974086,+49%,14750508,False
+2026-12-17,16:30,2026-12-17,TCBX,"Third Coast Bancshares, Inc.",Bonnen Dennis,Dir,P - Purchase,33.47,1500,165097,+1%,50205,True
+2026-12-17,16:29,2026-12-16,PLUG,Plug Power Inc,Crespo Jose Luis,"CEO, Pres",P - Purchase,1.01,50000,526990,+10%,50250,False
+2026-12-17,16:19,2026-12-15,TSSI,"Tss, Inc.",Woodward Peter H,Dir,P - Purchase,4.12,70000,3094354,+2%,288500,False
+2026-12-17,16:15,2026-12-16,MIND,"Mind Technology, Inc",Blum Peter H,Dir,P - Purchase,3.50,10000,207031,+5%,35000,False
+2026-12-17,16:15,2026-12-15,TEN,Tsakos Energy Navigation Ltd,Tsakos Nikolaos,CEO,P - Purchase,41.46,10000,5123802,0%,414621,False
+2026-12-17,16:08,2026-12-17,LND,Brasilagro - Brazilian Agricultural Real Estate Co,Elsztain Alejandro Gustavo,Dir,P - Purchase,2.81,13413,802976,+2%,37657,False
+2026-12-17,16:05,2026-12-17,FISI,Financial Institutions Inc,Dorn Andrew W Jr,Dir,P - Purchase,34.94,1000,41641,+2%,34940,True
+2026-12-17,16:05,2026-12-16,ABSI,Absci Corp,Pangalos Menelas N,Dir,P - Purchase,7.20,20949,263357,+9%,150833,True
+2026-12-17,15:58,2026-12-16,EML,Eastern Co,Galbato Chan,Dir,P - Purchase,32.51,1003,6387,+19%,32608,True
+2026-12-17,15:54,2026-12-16,EML,Eastern Co,Mitarotonda James A,"Dir, 10%",P - Purchase,32.51,1106,698719,0%,35956,True
+2026-12-17,15:53,2026-12-15,BGDE,"Big Digital Energy, Inc.","Endeavor Blockchain, LLC","SEE REMARKS, 10%",P - Purchase,1.74,78625,179641,+78%,137009,False
