@@ -13055,7 +13055,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-02,16:13,2026-12-01,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,144.27,13400,463540,+3%,1933167,False
 2026-12-02,16:10,2026-12-02,ORBS,Eightco Holdings Inc.,O'Donnell Kevin J,CEO,P - Purchase,0.58,50000,1446485,+4%,28990,True
 2026-12-02,16:06,2026-11-30,FLNA,"Filana Therapeutics, Inc.",Barry Richard,"Pres, CEO",P - Purchase,0.83,90083,2178670,+4%,74769,True
-2026-12-02,16:01,2026-11-30,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.22,19882,11940105,0%,64046,False
+2026-12-02,16:01,2026-11-30,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.22,19882,11940105,0%,64046,True
 2026-12-02,16:01,2026-12-02,UCB,United Community Banks Inc,Davis Sally Pope,Dir,P - Purchase,35.52,1500,9620,+18%,53273,False
 2026-12-02,16:01,2026-12-01,ORBS,Eightco Holdings Inc.,Lee Thomas Jong,Dir,P - Purchase,0.57,178571,178571,New,101357,True
 2026-12-02,15:23,2026-12-01,RAKR,Rainmaker Worldwide Inc.,Viva Industries Inc.,10%,P - Purchase,0.01,24000000,31815979,+307%,120000,False
@@ -13214,7 +13214,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-01,17:40,2026-11-27,BBANC,,Kauder Joseph,CHIEF FINANCIAL OFFICER,P - Purchase,24.76,4040,4040,New,100030,False
 2026-12-01,17:38,2026-11-30,FFLNC,,Bulls Herman E,Director,P - Purchase,5.27,25000,194550,+15%,131750,False
 2026-12-01,17:36,2026-11-30,TTRMD,,Smith Simon Mackenzie,Director,P - Purchase,34.76,2891,2891,New,100491,False
-2026-12-04,17:50,2026-12-02,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.19,18675,11958780,0%,59517,False
+2026-12-04,17:50,2026-12-02,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.19,18675,11958780,0%,59517,True
 2026-12-04,17:21,2026-12-03,LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima,Mindlin Marcos Marcelo,Dir,P - Purchase,90892.20,346,345917,0%,31441167,False
 2026-12-04,17:19,2026-12-02,PLBY,"Playboy, Inc.",Docler Holding S.A R.L.,"Dir, 10%",P - Purchase,1.30,1233000,24105391,+5%,1604339,False
 2026-12-04,17:13,2026-12-04,FUN,Six Flags Entertainment Corporation/New,Jaffer Rehan,Dir,P - Purchase,11.88,155000,8600000,+2%,1841400,False
@@ -13477,7 +13477,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-14,19:41,2026-12-10,CVSI,"Cv Sciences, Inc.",Cheever Charlie E III,10%,P - Purchase,0.02,3115635,40086236,+8%,58212,False
 2026-12-14,19:38,2026-12-11,STXS,"Stereotaxis, Inc.",Isaac Paul J,Dir,P - Purchase,0.79,71753,2968909,+2%,56450,True
 2026-12-14,18:36,2026-12-11,AIRI,Air Industries Group,Taglich Michael N,"Dir, 10%",P - Purchase,2.65,10000,465843,+2%,26500,False
-2026-12-14,18:33,2026-12-08,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.00,13219,11971999,0%,39658,False
+2026-12-14,18:33,2026-12-08,EP,Empire Petroleum Corp,"Energy Evolution Master Fund, Ltd.",10%,P - Purchase,3.00,13219,11971999,0%,39658,True
 2026-12-14,18:33,2026-12-10,AMS,American Shared Hospital Services,Stachowiak Raymond C,"Exec COB, 10%",P - Purchase,0.91,56782,2336987,+2%,51672,False
 2026-12-14,18:03,2026-12-10,FULC,"Fulcrum Therapeutics, Inc.","Adar1 Capital Management, LLC",10%,P - Purchase,3.88,150402,7789000,+2%,583454,False
 2026-12-14,17:20,2026-12-11,GEVO,"Gevo, Inc.",Werpy Todd Allen,Dir,P - Purchase,1.50,75000,137583,+120%,112470,False
@@ -13706,6 +13706,23 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-18,10:58,2026-12-15,BBCI,Bradbury Capital Inc.,Loo See Yuen,"CEO, 10%",P - Purchase,3.26,204345,15330124,+1%,665180,False
 2026-12-18,10:54,2026-12-18,CLNE,Clean Energy Fuels Corp.,Corbus Barclay,"Pres, CEO",P - Purchase,1.14,50000,1425021,+4%,56977,False
 2026-12-18,09:50,2026-12-16,PYXS,"Pyxis Oncology, Inc.",Gordonmd Global Investments LP,10%,P - Purchase,2.03,120844,31324662,0%,244928,False
-2026-12-18,08:45,2026-12-17,ELUT,Elutia Inc.,Ferguson Matthew,CFO,P - Purchase,1.02,70000,567917,+14%,71400,False
+2026-12-18,08:45,2026-12-17,ELUT,Elutia Inc.,Ferguson Matthew,CFO,P - Purchase,1.02,70000,567917,+14%,71400,True
 2026-12-18,08:36,2026-12-17,LIS,Lis Technologies Inc,Yu Jiang,"CEO, COB, 10%",P - Purchase,6.00,41000,7841000,+1%,246000,True
 2026-12-18,08:34,2026-12-17,LIS,Lis Technologies Inc,Liebenberg Christo Johannes,Pres,P - Purchase,6.00,41000,2441000,+2%,246000,True
+2026-12-18,17:25,2026-12-16,IESC,"Ies Holdings, Inc.",Fouts John Louis,Dir,P - Purchase,177.98,2500,24635,+11%,444950,False
+2026-12-18,17:08,2026-12-17,FMAO,Farmers & Merchants Bancorp Inc,Allen Gregory R,Dir,P - Purchase,30.83,1000,1433,+231%,30830,False
+2026-12-18,17:00,2026-12-17,ELUT,Elutia Inc.,Rakin Kevin,"Dir, 10%",P - Purchase,1.07,300000,5405098,+6%,321000,True
+2026-12-18,17:00,2026-12-14,EP,Empire Petroleum Corp,Mulacek Phil E,"Dir, 10%",P - Purchase,2.94,25072,11712575,0%,73807,True
+2026-12-18,16:51,2026-12-17,ZVIA,Zevia Pbc,"Topline Capital Partners, LP",10%,P - Purchase,0.78,1490423,9179243,+19%,1156442,True
+2026-12-18,16:44,2026-12-16,AMS,American Shared Hospital Services,Stachowiak Raymond C,"Exec COB, 10%",P - Purchase,1.04,54269,2461752,+2%,56293,False
+2026-12-18,16:39,2026-12-17,ZVIA,Zevia Pbc,"Topline Capital Management, LLC",See Explanation in Footnotes,P - Purchase,0.78,1490423,9179243,+19%,1156442,True
+2026-12-18,16:37,2026-12-17,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,124.96,13400,624340,+2%,1674499,False
+2026-12-18,16:30,2026-12-16,LX,Lexinfintech Holdings Ltd.,Xiao Wenjie,CEO,P - Purchase,0.93,497788,7841396,+7%,464429,False
+2026-12-18,16:30,2026-12-16,DCM,"Defi Capital Markets, Inc.",Ault Milton C III,"Dir, 10%",P - Purchase,3.96,7600,1269879,+1%,30076,False
+2026-12-18,16:30,2026-12-16,PINE,"Alpine Income Property Trust, Inc.","Cto Realty Growth, Inc.",10%,P - Purchase,16.03,22294,1269996,+2%,357450,False
+2026-12-18,16:27,2025-12-23,FUSE,Fusemachines Inc.,"Consilium Frontier Equity Fund, L.P.",10%,P - Purchase,1.70,588235,6221301,+10%,1000000,False
+2026-12-18,16:03,2026-12-16,TLSI,"Trisalus Life Sciences, Inc.",Stansky Michael P,Dir,P - Purchase,2.14,150000,1790420,+9%,321500,False
+2026-12-18,16:01,2026-09-10,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.58,32000,2798847,+1%,50580,False
+2026-12-18,16:01,2026-09-28,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.62,32000,2922847,+1%,51840,False
+2026-12-18,16:01,2026-09-23,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.67,60000,2890847,+2%,100200,False
+2026-12-18,16:01,2026-09-18,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.66,32000,2830847,+1%,53201,False
