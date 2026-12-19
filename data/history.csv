@@ -13710,7 +13710,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-18,08:36,2026-12-17,LIS,Lis Technologies Inc,Yu Jiang,"CEO, COB, 10%",P - Purchase,6.00,41000,7841000,+1%,246000,True
 2026-12-18,08:34,2026-12-17,LIS,Lis Technologies Inc,Liebenberg Christo Johannes,Pres,P - Purchase,6.00,41000,2441000,+2%,246000,True
 2026-12-18,17:25,2026-12-16,IESC,"Ies Holdings, Inc.",Fouts John Louis,Dir,P - Purchase,177.98,2500,24635,+11%,444950,False
-2026-12-18,17:08,2026-12-17,FMAO,Farmers & Merchants Bancorp Inc,Allen Gregory R,Dir,P - Purchase,30.83,1000,1433,+231%,30830,False
+2026-12-18,17:08,2026-12-17,FMAO,Farmers & Merchants Bancorp Inc,Allen Gregory R,Dir,P - Purchase,30.83,1000,1433,+231%,30830,True
 2026-12-18,17:00,2026-12-17,ELUT,Elutia Inc.,Rakin Kevin,"Dir, 10%",P - Purchase,1.07,300000,5405098,+6%,321000,True
 2026-12-18,17:00,2026-12-14,EP,Empire Petroleum Corp,Mulacek Phil E,"Dir, 10%",P - Purchase,2.94,25072,11712575,0%,73807,True
 2026-12-18,16:51,2026-12-17,ZVIA,Zevia Pbc,"Topline Capital Partners, LP",10%,P - Purchase,0.78,1490423,9179243,+19%,1156442,True
@@ -13726,3 +13726,6 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-18,16:01,2026-09-28,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.62,32000,2922847,+1%,51840,False
 2026-12-18,16:01,2026-09-23,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.67,60000,2890847,+2%,100200,False
 2026-12-18,16:01,2026-09-18,MDAI,"Spectral Ai, Inc.",Dimaio John Michael,Dir,P - Purchase,1.66,32000,2830847,+1%,53201,False
+2026-12-18,19:07,2026-12-16,FMFG,"Farmers & Merchants Bancshares, Inc.",Renbaum Barry J.,10%,P - Purchase,18.67,6998,342429,+2%,130653,False
+2026-12-18,17:46,2026-12-16,ANGX,"Angel Studios, Inc.",Sarowitz Steven I,Dir,P - Purchase,4.29,622636,2954773,+27%,2673754,False
+2026-12-18,17:32,2026-12-17,FMAO,Farmers & Merchants Bancorp Inc,Vernon David P,Dir,P - Purchase,30.95,808,51957,+2%,25008,True
