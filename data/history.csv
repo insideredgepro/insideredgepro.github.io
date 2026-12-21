@@ -13508,7 +13508,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-14,13:55,2025-05-09,AZTA,"Azenta, Inc.",Lin Lawrence Y.,"EVP, CFO, Treasurer",P - Purchase,27.00,1000,124698,+1%,27000,True
 2026-12-14,13:49,2026-12-14,CWBC,Community West Bancshares,Bartlein Robert,Dir,P - Purchase,21.90,2000,456696,0%,43800,True
 2026-12-14,13:33,2026-12-10,SKYD,Skydance Corp,Cardinale Gerald J.,Dir,P - Purchase,6.96,597887,442430018,0%,4161592,False
-2026-12-14,13:06,2026-12-11,BBT,Beacon Financial Corp,Nowak Bogdan,Dir,P - Purchase,27.55,1000,115539,+1%,27550,False
+2026-12-14,13:06,2026-12-11,BBT,Beacon Financial Corp,Nowak Bogdan,Dir,P - Purchase,27.55,1000,115539,+1%,27550,True
 2026-12-14,12:55,2026-12-11,GRNT,"Granite Ridge Resources, Inc.",Miller Matthew Reade,Dir,P - Purchase,4.73,10358,2587501,0%,48993,False
 2026-12-14,12:45,2026-12-11,LKFN,Lakeland Financial Corp,Welch M Scott,Dir,P - Purchase,54.29,10000,222006,+5%,542897,False
 2026-12-14,10:50,2026-05-18,GRNT,"Granite Ridge Resources, Inc.",Perry Griffin,Dir,P - Purchase,5.37,120000,2269369,+6%,643800,True
@@ -13733,3 +13733,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-18,20:54,2026-12-16,DAL,"Delta Air Lines, Inc.",Berkshire Hathaway Inc,10%,P - Purchase,80.83,3815762,69607000,+6%,308416553,False
 2026-12-21,06:15,2026-12-17,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.12,1413280,92420120,+2%,175883,False
 2026-12-21,06:04,2026-12-18,XTIA,"Xti Aerospace, Inc.",Evans Allan Thomas,Dir,P - Purchase,0.99,100000,300000,+50%,99000,False
+2026-12-21,08:45,2026-12-18,TROX,Tronox Holdings Plc,Srivisal John,"SVP, CFO",P - Purchase,1.75,170000,482377,+54%,296735,False
+2026-12-21,08:38,2026-12-18,BBT,Beacon Financial Corp,Rosengren Eric S,Dir,P - Purchase,27.08,1000,9131,+12%,27075,True
+2026-12-21,08:00,2026-12-17,VANI,"Vivani Medical, Inc.",Williams Gregg,"Dir, 10%",P - Purchase,1.39,24188,48686620,0%,33551,False
+2026-12-21,06:30,2026-12-17,UEC,Uranium Energy Corp,Abraham Spencer,Dir,P - Purchase,5.27,19000,751659,+3%,100122,True
