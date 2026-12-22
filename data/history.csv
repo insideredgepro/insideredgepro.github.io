@@ -13748,7 +13748,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-21,17:59,2026-12-17,NNI,Nelnet Inc,Dunlap Michael S,"Exec COB, 10%",P - Purchase,108.12,405814,1261581,+47%,43874581,False
 2026-12-21,17:46,2026-12-18,MFM,Aberdeen Municipal Income Fund,"Jpmorgan Chase Bank, N.A.",10%,P - Purchase,100000.00,600,2841,+27%,60000000,False
 2026-12-21,17:23,2026-12-17,UTI,Universal Technical Institute Inc,"Coliseum Capital Management, LLC",Dir,P - Purchase,25.19,67163,2586149,+3%,1692004,False
-2026-12-21,17:14,2026-12-18,VRA,"Vera Bradley, Inc.",Meslow Andrew,Dir,P - Purchase,5.28,15000,665000,+2%,79150,False
+2026-12-21,17:14,2026-12-18,VRA,"Vera Bradley, Inc.",Meslow Andrew,Dir,P - Purchase,5.28,15000,665000,+2%,79150,True
 2026-12-21,17:03,2026-12-17,SATL,Satellogic Inc.,Greer Dustin Yoshio,CFO,P - Purchase,2.18,20000,20000,New,43596,False
 2026-12-21,17:02,2026-12-17,GLP,Global Partners LP,Global Gp LLC,General Partner,P - Purchase,43.89,6656,230447,+3%,292120,False
 2026-12-21,16:53,2026-12-18,MCHP,Microchip Technology Inc,Sanghi Steve,"Pres, CEO, Chair of Bd",P - Purchase,63.79,31000,9491504,0%,1977600,False
@@ -13765,3 +13765,20 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-22,09:01,2026-12-21,UBCP,United Bancorp Inc /Oh/,Glessner Gary W,Dir,P - Purchase,14.75,3953,111955,+4%,58307,True
 2026-12-22,08:59,2026-12-21,BORR,Borr Drilling Ltd,Troim Tor Olav,Dir,P - Purchase,5.00,500000,51162517,+1%,2499250,True
 2026-12-22,06:41,2026-12-21,LND,Brasilagro - Brazilian Agricultural Real Estate Co,Elsztain Alejandro Gustavo,Dir,P - Purchase,2.84,9200,813776,+1%,26149,False
+2026-12-22,17:29,2026-12-21,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,129.45,13400,651140,+2%,1734632,False
+2026-12-22,17:20,2026-12-22,VRA,"Vera Bradley, Inc.",Brockman Ivan,Dir,P - Purchase,5.22,10000,47574,+27%,52167,True
+2026-12-22,17:12,2026-12-21,NAT,Nordic American Tankers Ltd,Hansson Alexander,Dir,P - Purchase,6.98,500000,7000000,+8%,3490000,False
+2026-12-22,16:32,2026-12-18,MTDR,Matador Resources Co,Baty Robert Gaines,Dir,P - Purchase,42.85,700,78238,+1%,29995,True
+2026-12-22,16:30,2026-12-18,LX,Lexinfintech Holdings Ltd.,Xiao Wenjie,CEO,P - Purchase,0.99,250000,8091396,+3%,247250,False
+2026-12-22,16:30,2026-12-18,DMRA,"Damora Therapeutics, Inc.",Fairmount Funds Management LLC,"Dir, 10%",P - Purchase,30.00,333333,9046333,+4%,9999990,False
+2026-12-22,16:30,2026-12-18,DCM,"Defi Capital Markets, Inc.",Ault Milton C III,"Dir, 10%",P - Purchase,4.20,12000,1281879,+1%,50454,False
+2026-12-22,16:22,2026-12-18,PYYX,"Pyxus International, Inc.","Owl Creek Asset Management, L.P.",10%,P - Purchase,1.57,1109081,26784896,+4%,1738032,False
+2026-12-22,16:18,2026-12-18,XZO,"Exzeo Group, Inc.",Baker Brook Armstrong,GC,P - Purchase,13.94,10020,251435,+4%,139679,True
+2026-12-22,16:17,2026-12-18,XZO,"Exzeo Group, Inc.",Bulku Suela,CFO,P - Purchase,13.94,10020,317283,+3%,139679,True
+2026-12-22,16:16,2026-12-18,XZO,"Exzeo Group, Inc.",Mitchell Kevin Andrew,Pres,P - Purchase,13.94,12510,726004,+2%,174389,True
+2026-12-22,16:15,2026-12-18,KOD,Kodiak Sciences Inc.,Baker Bros. Advisors LP,"Dir, 10%",P - Purchase,126.00,1300000,21649879,+6%,163800000,False
+2026-12-22,16:10,2026-12-21,AOUT,"American Outdoor Brands, Inc.",Gluchowski Gregory J. Jr.,Dir,P - Purchase,16.74,10000,103148,+11%,167400,False
+2026-12-22,16:01,2026-12-22,BNC,Bnb Standard Corp,Scaramucci Anthony,Dir,P - Purchase,2.73,36630,36630,New,99974,False
+2026-12-22,15:00,2026-12-18,BHM,"Bluerock Homes Trust, Inc.",Vohs Christopher J.,"CFO, Treasurer",P - Purchase,22.50,2400,4800,+100%,54000,False
+2026-12-22,14:48,2026-12-18,CRESY,Cresud Inc,Elsztain Alejandro Gustavo,Dir,P - Purchase,8.51,11700,1275773,+1%,99567,False
+2026-12-22,12:46,2026-12-18,KTTA,Pasithea Therapeutics Corp.,Coastlands Capital LP,10%,P - Purchase,0.38,1765149,7267698,+32%,670496,False
