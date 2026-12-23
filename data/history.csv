@@ -13670,7 +13670,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-17,18:18,2026-12-16,EML,Eastern Co,Everets John,Dir,P - Purchase,32.51,796,144337,+1%,25878,True
 2026-12-17,18:10,2026-12-15,SJT,San Juan Basin Royalty Trust,Oliver Eric L,10%,P - Purchase,4.29,123122,6541127,+2%,528313,False
 2026-12-17,18:00,2026-12-15,CRGY,Crescent Energy Co,Rowland Marcus C,Dir,P - Purchase,8.90,10000,63946,+19%,88990,False
-2026-12-17,17:59,2026-12-16,JUSH,Jushi Holdings Inc.,Cacioppo James,"CEO, 10%",P - Purchase,0.42,23809524,48267434,+97%,10000000,False
+2026-12-17,17:59,2026-12-16,JUSH,Jushi Holdings Inc.,Cacioppo James,"CEO, 10%",P - Purchase,0.42,23809524,48267434,+97%,10000000,True
 2026-12-17,17:29,2026-12-15,AKA,A.K.A. Brands Holding Corp.,Long Ciaran Joseph,CEO,P - Purchase,9.63,5187,119264,+5%,49953,False
 2026-12-17,17:18,2026-12-15,LYCA,"Lycia Therapeutics, Inc.",Burroughs Amy L.,Dir,P - Purchase,44.50,11325,11325,New,503963,False
 2026-12-17,17:05,2026-12-17,XPRO,Expro Ltd,Drummond Robert Wayne Jr,Dir,P - Purchase,10.21,10000,105192,+11%,102089,True
@@ -13694,7 +13694,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-17,21:13,2026-12-16,TMCR,Metals Royalty Co Inc.,O'Neill Brian Thomas,Dir,P - Purchase,1.82,30000,1414856,+2%,54606,True
 2026-12-17,21:12,2026-12-16,TMCR,Metals Royalty Co Inc.,Paes-Braga Brian,"COB, CEO, 10%",P - Purchase,2.10,100410,17773040,+1%,210759,True
 2026-12-17,19:24,2026-12-16,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,124.54,13400,610940,+2%,1668821,False
-2026-12-17,19:22,2026-12-17,IE,Ivanhoe Electric Inc.,Melvin Joseph Taylor,"Pres, CEO",P - Purchase,5.57,27000,698807,+4%,150317,False
+2026-12-17,19:22,2026-12-17,IE,Ivanhoe Electric Inc.,Melvin Joseph Taylor,"Pres, CEO",P - Purchase,5.57,27000,698807,+4%,150317,True
 2026-12-18,07:01,2026-05-04,SPTX,"Seaport Therapeutics, Inc.",Torres Denice,Dir,P - Purchase,18.00,2777,21183,+15%,49986,True
 2026-12-18,07:00,2026-05-04,SPTX,"Seaport Therapeutics, Inc.",Hombach Robert J.,Dir,P - Purchase,18.00,13888,26888,+107%,249984,True
 2026-12-18,07:00,2026-05-04,SPTX,"Seaport Therapeutics, Inc.",Peterson Sandra E,Dir,P - Purchase,18.00,16666,16666,New,299988,True
@@ -13782,3 +13782,12 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-22,15:00,2026-12-18,BHM,"Bluerock Homes Trust, Inc.",Vohs Christopher J.,"CFO, Treasurer",P - Purchase,22.50,2400,4800,+100%,54000,False
 2026-12-22,14:48,2026-12-18,CRESY,Cresud Inc,Elsztain Alejandro Gustavo,Dir,P - Purchase,8.51,11700,1275773,+1%,99567,False
 2026-12-22,12:46,2026-12-18,KTTA,Pasithea Therapeutics Corp.,Coastlands Capital LP,10%,P - Purchase,0.38,1765149,7267698,+32%,670496,False
+2026-12-22,21:50,2026-12-18,CMCT,Creative Media & Community Trust Corp,Kuba Shaul,Dir,P - Purchase,5.82,438712,808991,+118%,2553932,True
+2026-12-22,21:49,2026-12-18,CMCT,Creative Media & Community Trust Corp,Shemesh Avraham,Dir,P - Purchase,5.82,438712,808991,+118%,2553932,True
+2026-12-22,21:48,2026-12-18,CMCT,Creative Media & Community Trust Corp,Ressler Richard S,Dir,P - Purchase,5.82,438712,808995,+118%,2553932,True
+2026-12-22,18:57,2026-12-18,AMS,American Shared Hospital Services,Stachowiak Raymond C,"Exec COB, 10%",P - Purchase,1.09,36722,2498474,+1%,39883,False
+2026-12-22,18:33,2026-12-18,PYXS,"Pyxis Oncology, Inc.",Gordonmd Global Investments LP,10%,P - Purchase,2.08,153761,15816514,+1%,319614,False
+2026-12-22,18:30,2026-12-22,LND,Brasilagro - Brazilian Agricultural Real Estate Co,Elsztain Alejandro Gustavo,Dir,P - Purchase,2.83,15189,828965,+2%,42920,False
+2026-12-22,18:14,2026-12-22,JUSH,Jushi Holdings Inc.,Cacioppo James,"CEO, 10%",P - Purchase,0.26,675800,41423607,+2%,175708,True
+2026-12-22,18:12,2026-12-21,JUSH,Jushi Holdings Inc.,Mosier Michelle O,CFO,P - Purchase,0.26,100000,247733,+68%,26000,True
+2026-12-22,17:43,2026-12-18,IE,Ivanhoe Electric Inc.,Neeser Jordan,CFO,P - Purchase,5.75,11500,118595,+11%,66125,True
