@@ -13759,8 +13759,8 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-21,16:16,2026-12-17,BBT,Beacon Financial Corp,Hill Willard I Jr,Dir,P - Purchase,26.98,1000,16142,+7%,26980,True
 2026-12-21,16:15,2026-12-17,DLHC,Dlh Holdings Corp.,Wynnefield Partners Small Cap Value LP,10%,P - Purchase,1.95,15000,3701421,0%,29247,True
 2026-12-21,15:48,2026-12-18,NOV,Nov Inc.,Melcher Patricia B,Dir,P - Purchase,17.31,6000,41056,+17%,103860,False
-2026-12-21,21:41,2026-12-17,FBLG,"Fibrobiologics, Inc.",Khoja Hamid,Chief Scientific Officer,P - Purchase,0.05,950570,1252141,+315%,50570,False
-2026-12-22,10:25,2026-12-18,ESOA,Energy Services of America Corp,Farrell Patrick J,Dir,P - Purchase,8.17,3475,15934,+28%,28391,False
+2026-12-21,21:41,2026-12-17,FBLG,"Fibrobiologics, Inc.",Khoja Hamid,Chief Scientific Officer,P - Purchase,0.05,950570,1252141,+315%,50570,True
+2026-12-22,10:25,2026-12-18,ESOA,Energy Services of America Corp,Farrell Patrick J,Dir,P - Purchase,8.17,3475,15934,+28%,28391,True
 2026-12-22,09:20,2026-12-21,UBCP,United Bancorp Inc /Oh/,Clark Jonathan Chase,Dir,P - Purchase,14.75,2171,55638,+4%,32022,True
 2026-12-22,09:01,2026-12-21,UBCP,United Bancorp Inc /Oh/,Glessner Gary W,Dir,P - Purchase,14.75,3953,111955,+4%,58307,True
 2026-12-22,08:59,2026-12-21,BORR,Borr Drilling Ltd,Troim Tor Olav,Dir,P - Purchase,5.00,500000,51162517,+1%,2499250,True
@@ -13796,3 +13796,17 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-23,06:05,2026-12-21,GLSI,"Greenwich Lifesciences, Inc.",Hallock Kenneth,"CEO, CFO, 10%",P - Purchase,16.05,62305,459638,+16%,999995,False
 2026-12-23,06:00,2026-12-22,TSM,Taiwan Semiconductor Manufacturing Co Ltd,Yuan Lipen,VP,P - Purchase,62.85,1000,12427,+9%,62850,True
 2026-12-23,06:00,2026-12-21,TSM,Taiwan Semiconductor Manufacturing Co Ltd,Hsu Kuo-Chin,VP,P - Purchase,359.00,300,221368,0%,107700,True
+2026-12-23,16:35,2024-08-22,BTMD,Biote Corp.,325 Capital LLC,10%,P - Purchase,6.05,916055,4548127,+25%,5539819,False
+2026-12-23,16:33,2026-11-17,APEI,American Public Education Inc,325 Capital LLC,See Footnotes,P - Purchase,40.81,158720,1367832,+13%,6477384,False
+2026-12-23,16:30,2026-12-22,CTRN,Citi Trends Inc,Jenkins Margaret L,Dir,P - Purchase,36.30,1000,16844,+6%,36300,False
+2026-12-23,16:28,2026-12-21,LENZ,"Lenz Therapeutics, Inc.",Leonard Braden Michael,10%,P - Purchase,2.58,66747,4488609,+2%,171958,False
+2026-12-23,16:15,2026-12-21,SJT,San Juan Basin Royalty Trust,Oliver Eric L,10%,P - Purchase,4.91,47163,6645746,+1%,231526,False
+2026-12-23,16:15,2026-12-17,NXRT,"Nexpoint Residential Trust, Inc.",Dondero James D,"Pres, 10%",P - Purchase,14.67,18411,3656683,+1%,270089,False
+2026-12-23,16:15,2026-12-21,CRT,Cross Timbers Royalty Trust,Oliver Eric L,10%,P - Purchase,14.01,9272,1050391,+1%,129930,False
+2026-12-23,16:11,2026-12-22,GLNG,Golar Lng Ltd,Staubo Karl Fredrik,CEO,P - Purchase,45.00,15000,47000,+47%,675000,True
+2026-12-23,16:11,2026-12-22,GLNG,Golar Lng Ltd,Troim Tor Olav,Dir,P - Purchase,45.22,100000,3197687,+3%,4522000,True
+2026-12-23,16:05,2026-12-17,FBLG,"Fibrobiologics, Inc.",Lewis Jon Slade,Dir,P - Purchase,0.06,2851711,2851711,New,157700,True
+2026-12-23,14:30,2026-12-10,RCT,Redcloud Holdings Plc,Kunz Hans Rudolf,Dir,P - Purchase,3.50,13682,88935,+18%,47887,True
+2026-12-23,14:30,2026-12-10,RCT,Redcloud Holdings Plc,Senn Nikolaus Beat,Dir,P - Purchase,3.50,113781,232295,+96%,398234,True
+2026-12-23,12:37,2026-12-18,ESOA,Energy Services of America Corp,Reynolds Douglas V,"Pres, 10%",P - Purchase,8.21,12300,1940594,+1%,101001,True
+2026-12-23,12:35,2026-12-21,ESOA,Energy Services of America Corp,Reynolds Marshall T,Dir,P - Purchase,8.65,100000,1325373,+8%,865000,True
