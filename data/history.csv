@@ -13778,7 +13778,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-22,16:16,2026-12-18,XZO,"Exzeo Group, Inc.",Mitchell Kevin Andrew,Pres,P - Purchase,13.94,12510,726004,+2%,174389,True
 2026-12-22,16:15,2026-12-18,KOD,Kodiak Sciences Inc.,Baker Bros. Advisors LP,"Dir, 10%",P - Purchase,126.00,1300000,21649879,+6%,163800000,False
 2026-12-22,16:10,2026-12-21,AOUT,"American Outdoor Brands, Inc.",Gluchowski Gregory J. Jr.,Dir,P - Purchase,16.74,10000,103148,+11%,167400,False
-2026-12-22,16:01,2026-12-22,BNC,Bnb Standard Corp,Scaramucci Anthony,Dir,P - Purchase,2.73,36630,36630,New,99974,False
+2026-12-22,16:01,2026-12-22,BNC,Bnb Standard Corp,Scaramucci Anthony,Dir,P - Purchase,2.73,36630,36630,New,99974,True
 2026-12-22,15:00,2026-12-18,BHM,"Bluerock Homes Trust, Inc.",Vohs Christopher J.,"CFO, Treasurer",P - Purchase,22.50,2400,4800,+100%,54000,False
 2026-12-22,14:48,2026-12-18,CRESY,Cresud Inc,Elsztain Alejandro Gustavo,Dir,P - Purchase,8.51,11700,1275773,+1%,99567,False
 2026-12-22,12:46,2026-12-18,KTTA,Pasithea Therapeutics Corp.,Coastlands Capital LP,10%,P - Purchase,0.38,1765149,7267698,+32%,670496,False
@@ -13951,3 +13951,18 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-21,16:30,2026-12-17,CCRH,,Buckley Peter J.,See Remarks,P - Purchase,85.01,62799,169673,+59%,5338543,False
 2026-12-28,06:02,2026-12-23,YSG,Yatsen Holding Ltd,Yang Donghao,CFO,P - Purchase,0.13,1059960,94893360,+1%,132990,False
 2026-12-28,06:01,2026-12-23,TSM,Taiwan Semiconductor Manufacturing Co Ltd,Yuan Lipen,VP,P - Purchase,64.46,1000,13427,+8%,64460,True
+2026-12-28,17:59,2026-12-22,ABEO,Abeona Therapeutics Inc.,"Funicular Funds, LP",10%,P - Purchase,2.56,180686,7838402,+2%,463231,False
+2026-12-28,17:56,2026-12-23,GEMI,"Gemini Space Station, Inc.","Winklevoss Capital Fund, LLC","Dir, 10%",P - Purchase,1.25,1183462,8326319,+17%,1479328,False
+2026-12-28,17:13,2026-12-24,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,128.42,13400,691340,+2%,1720760,False
+2026-12-28,17:10,2026-12-23,TEAM,Atlassian Corp,Cannon-Brookes Michael,"CEO, Co-Founder, 10%",P - Purchase,125.51,13400,677940,+2%,1681884,False
+2026-12-28,17:01,2026-12-22,XBP,"Xbp Global Holdings, Inc.","Gates Capital Management, Inc.",10%,P - Purchase,2.88,23814,8452837,0%,68680,False
+2026-12-28,16:57,2026-12-28,XRN,Chiron Real Estate Inc.,Hawkins Philip L,Dir,P - Purchase,37.99,3000,6060,+98%,113962,False
+2026-12-28,16:53,2026-05-15,UA,"Under Armour, Inc.",Watsa V Prem Et Al,10%,P - Purchase,4.40,6677749,72856093,+10%,29356432,False
+2026-12-28,16:30,2026-12-22,LX,Lexinfintech Holdings Ltd.,Xiao Wenjie,CEO,P - Purchase,1.02,173449,8264845,+2%,176133,False
+2026-12-28,16:27,2026-12-24,MITT,"Tpg Mortgage Investment Trust, Inc.",Smith Nicholas P,Chief Investment Officer,P - Purchase,4.33,183000,349666,+110%,792756,False
+2026-12-28,16:20,2026-12-22,BNC,Bnb Standard Corp,Yzilabs Management Ltd.,10%,P - Purchase,2.88,482694,10232439,+5%,1391969,True
+2026-12-28,16:15,2026-12-22,NA,"Vinebrook Homes Trust, Inc.",McGraner Matt,See Remarks,P - Purchase,17.75,14085,14085,New,250009,True
+2026-12-28,16:15,2026-12-22,NA,"Vinebrook Homes Trust, Inc.",Richards Paul,See Remarks,P - Purchase,17.75,22536,22536,New,400014,True
+2026-12-28,13:22,2026-12-17,BBCI,Bradbury Capital Inc.,Loo See Yuen,"CEO, 10%",P - Purchase,3.82,114153,15444277,+1%,435872,False
+2026-12-28,11:23,2026-11-25,DMAC,Diamedica Therapeutics Inc.,Trill Ab,10%,P - Purchase,7.98,1562500,10388242,+18%,12461250,False
+2026-12-28,10:44,2026-12-22,BNC,Bnb Standard Corp,Yzilabs Management Ltd.,10%,P - Purchase,2.91,482694,10232439,+5%,1405484,True
