@@ -12382,7 +12382,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-11-19,15:53,2026-11-17,INLX,"Intellinetics, Inc.",Seid Paul,Dir,P - Purchase,3.90,10121,202922,+5%,39519,False
 2026-11-19,15:25,2026-11-19,TROX,Tronox Holdings Plc,Jones Stephen J,Dir,P - Purchase,1.56,25000,184223,+16%,38998,True
 2026-11-19,21:40,2026-11-18,RMIX,"Suncrete, Inc.",Heyer Andrew R,Dir,P - Purchase,7.31,25000,1425924,+2%,182800,True
-2026-11-19,21:03,2026-11-18,CRVO,Cervomed Inc.,Alam John J,"CEO, Pres, 10%",P - Purchase,1.53,100000,1596578,+7%,152621,False
+2026-11-19,21:03,2026-11-18,CRVO,Cervomed Inc.,Alam John J,"CEO, Pres, 10%",P - Purchase,1.53,100000,1596578,+7%,152621,True
 2026-11-20,12:01,2026-11-19,BBOTJ,,Foster Watt R Jr,Director,P - Purchase,25.15,2000,128360,+2%,50300,False
 2026-11-20,11:57,2026-11-13,BBHRB,,Poillon Diane,Director,P - Purchase,70.75,1500,5628,+36%,106131,True
 2026-11-20,10:32,2026-11-19,TTISI,,Hill Gary L.,Chief Executive Officer,P - Purchase,25.00,6000,61887,+11%,150000,False
@@ -13664,7 +13664,7 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-17,12:54,2026-12-15,TFSL,Tfs Financial Corp,Weir Daniel F,Dir,P - Purchase,14.01,16500,111691,+17%,231165,False
 2026-12-17,11:32,2026-12-15,ASYS,Amtech Systems Inc,Sabol Thomas B,CFO,P - Purchase,12.78,2500,5977,+72%,31942,True
 2026-12-17,11:31,2026-12-15,ASYS,Amtech Systems Inc,Shechter Guy,"Pres, CEO",P - Purchase,12.98,2310,7659,+43%,29984,True
-2026-12-17,18:51,2026-12-15,CRK,Comstock Resources Inc,"Jwj Bes, LLC",10%,P - Purchase,9.99,828993,209129077,0%,8281555,False
+2026-12-17,18:51,2026-12-15,CRK,Comstock Resources Inc,"Jwj Bes, LLC",10%,P - Purchase,9.99,828993,209129077,0%,8281555,True
 2026-12-17,18:47,2026-12-17,LND,Brasilagro - Brazilian Agricultural Real Estate Co,Elsztain Alejandro Gustavo,Dir,P - Purchase,2.81,13713,803276,+2%,38509,False
 2026-12-17,18:28,2026-12-15,SST,"System1, Inc.",Blend L Michael,"CEO, COB",P - Purchase,0.18,225000,225000,New,40388,False
 2026-12-17,18:18,2026-12-16,EML,Eastern Co,Everets John,Dir,P - Purchase,32.51,796,144337,+1%,25878,True
@@ -14004,3 +14004,12 @@ filing_date,filing_time,trade_date,ticker,company,insider_name,title,trade_type,
 2026-12-30,14:10,2026-12-23,STRL,"Sterling Infrastructure, Inc.",Rose B Andrew,Dir,P - Purchase,296.61,1000,1654,+153%,296607,False
 2026-12-30,19:14,2026-12-29,API,"Agora, Inc.",Zhao Bin,CEO,P - Purchase,3.93,39555,86497097,0%,155499,False
 2026-12-31,07:43,2026-12-28,AGMB,Agomab Therapeutics Nv,Epstein David R,Dir,P - Purchase,5.10,5000,75650,+7%,25500,False
+2026-12-31,16:30,2026-11-18,CRVO,Cervomed Inc.,Gregoire Sylvie,"Dir, 10%",P - Purchase,1.53,100000,1596578,+7%,152526,True
+2026-12-31,16:30,2026-12-30,MPU,Mega Matrix Inc,Demir Yaman,Dir,P - Purchase,1.21,95000,95000,New,114950,False
+2026-12-31,16:15,2026-12-30,MIND,"Mind Technology, Inc",Blum Peter H,Dir,P - Purchase,3.51,10000,245502,+4%,35100,False
+2026-12-31,16:15,2026-12-29,CRT,Cross Timbers Royalty Trust,Oliver Eric L,10%,P - Purchase,13.52,25731,1076122,+2%,347806,False
+2026-12-31,15:38,2026-12-30,NBH,Neuberger Municipal Fund Inc.,Bank of America Corp /de/,10%,P - Purchase,8.84,5000,0,-100%,44200,False
+2026-12-31,14:15,2026-12-21,USAC,Us Alliance Corp,Brier Jack H.,"COB, Pres,, CEO",P - Purchase,1.00,28154,595954,+5%,28154,False
+2026-12-31,13:53,2026-12-30,BBSI,Barrett Business Services Inc,Finn Mark Steven,Dir,P - Purchase,27.42,1000,24287,+4%,27420,False
+2026-12-31,12:43,2026-12-29,PYXS,"Pyxis Oncology, Inc.",Gordonmd Global Investments LP,10%,P - Purchase,2.10,95000,15911514,+1%,199206,False
+2026-12-31,11:45,2026-12-29,CRK,Comstock Resources Inc,"Arkoma Drilling, L.P.",10%,P - Purchase,10.19,736257,209129077,0%,7499998,True
